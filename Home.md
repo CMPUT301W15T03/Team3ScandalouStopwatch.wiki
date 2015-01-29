@@ -1,3 +1,5 @@
 Welcome to the Team3ScandalouStopwatch wiki!
 
 HI! cchomyc here!
+
+Miguel1 reporting for duty.
