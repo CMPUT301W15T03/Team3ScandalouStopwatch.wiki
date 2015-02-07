@@ -24,4 +24,32 @@ A list of all claims that have been submitted for approval is displayed.
 
 ### Basic Flow
 
-1. A list of all claims that have been submitted for approval is displayed.
+1. System displays a list of all claims that have been submitted for approval.
+
+## UC08.03.01: ViewSubmittedClaim
+
+### Participating Actors
+
+Approver
+
+### Goal
+
+Approver sees all the details of a chosen claim that has been submitted for approval.
+
+### Trigger
+
+Approver chooses a claim from the submitted-filtered claims list.
+
+### Precondition
+
+At least one claim has been submitted for approval.
+
+### Postcondition
+
+A screen containing all the details of the chosen claim is displayed.
+
+### Basic Flow
+
+1. Approver chooses a claim fromthe submitted-filtered claims list.
+
+2. System displays a screen containing all the details of the chosen claim.
