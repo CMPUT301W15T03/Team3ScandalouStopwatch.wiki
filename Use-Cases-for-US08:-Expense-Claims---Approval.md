@@ -1,6 +1,6 @@
-# US08.01 Use Cases
+# Use Cases for US08.01
 
-## US08.01.01 ViewSubmittedClaims
+## UC08.01.01: ViewSubmittedClaims
 
 ### Participating Actors
 
