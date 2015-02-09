@@ -14,7 +14,7 @@ I don't see where the interaction between the user and the system comes into pla
 
 ## Answer
 
-[Awaiting response.]
+Yes, its an extension of 08.01. In 08.01 you can sort the list by any way, say by amount of claim, or by claimant name while in 8.02 covers 8.01 by simply sorting it with starting date of travel.
 
 ## Question K2
 
@@ -22,7 +22,7 @@ I noticed that all the user stories are numbered ending in .01 (e.g US 08.01.01,
 
 ## Answer
 
-[Awaiting response.]
+No, its not a mistake. Its just so as when you may have two parts to a US. 
 
 ## Question K3
 
@@ -30,4 +30,4 @@ Can we upload our use cases as .xlsx (Excel) files?
 
 ## Answer
 
-[Awaiting response.]
+I'd strongly suggest you not to do this. Instead you can you project wiki to put excel like tables. Anyways, you will be using project wiki to put all your project part 2 stuff. So you can make pages for individual parts(Release planning, Requirement Specifications, UI Mockup, and Glossary). Then under the RS head, you can say add the individual test cases as tables. That makes it easier for you and as well as me to reference RS whenever we want.
