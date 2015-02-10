@@ -90,3 +90,141 @@
   </tr>
 </table>
 
+<!-- Use Case 01.03.01 -->
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 01.03.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">View an expense claim and its details.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant selects the claim they wish to view details for from the claim list.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows which expense claim they wish to view.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The claim which was selected has its details displayed on the screen.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System shows Claimant their current list of claims</li>
+            <li>Claimant selects the claim they wish to view to</li>
+            <li>System shows Claimant information about the selected claim</li>
+        </ol>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 01.04.01 -->
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 01.04.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">Edit an expense claim if changes are still allowed.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant long presses the claim they wish to edit and then selects the edit button.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows which claim they wish to edit and that claim can still be changed.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The claim details have been updated to reflect what the claimant has changed.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System shows Claimant their current list of claims</li>
+            <li>Claimant long clicks the claim they wish to edit</li>
+            <li>System shows Claimant current information about the selected claim</li>
+            <li>Claimant presses whichever field they wish to edit</li>
+            <li>Claimant enters appropriate information for the field</li>
+            <li>Claimant presses button to finish editing claim</li>
+            <li>System displays the selected claim with updated information</li>
+        </ol>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 01.05.01 -->
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 01.05.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">Delete an expense claim if changes are still allowed.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant long presses the claim they wish to delete from the claim list and then selects the delete button.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows which claim they wish to delete and the claim can still be changed.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The claim that was deleted no longer appears in the claims list.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System shows Claimant their current list of claims</li>
+            <li>Claimant long presses the claim they wish to delete</li>
+            <li>Claimant selects delete from menu that pops up</li>
+            <li>System displays list without the claim that was deleted</li>
+        </ol>
+    </td>
+  </tr>
+</table>
+
+
+
+
+
