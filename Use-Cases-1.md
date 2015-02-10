@@ -224,7 +224,45 @@
   </tr>
 </table>
 
-
-
-
-
+<!-- Use Case 01.06.01 -->
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 01.06.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">Save entered data so that it does not become lost.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant creates, edits, or deletes a claim.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant creates a claim or changes information about a claim.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The claim will save the claim/changes made and is persistent.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>Claimant creates/edits/deletes a claim</li>
+            <li>System updates information about the claim</li>
+            <li>System saves information about the claim</li>
+        </ol>
+    </td>
+  </tr>
+</table>
