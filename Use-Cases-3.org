@@ -1,0 +1,13 @@
+* Expense Claims / Tags
+|User Story|US03.01.01|US03.02.01|
+|Case Name|TagClaim||
+|Participating Actors|Claimant||
+|Goal|Add a tag to an existing claim||
+|Trigger|Claimant wishes to add a tag to a claim||
+|Precondition|The tag and the claim have previously been entered||
+|Postcondition|On success, the claim is labelled with that tag||
+|Flow|1. Claimant views information for that claim||
+||2. Claimant indicates that (s)he would like to add a tag||
+||3. System displays list of entered tags||
+||4. Claimant chooses desired tag||
+||5. System adds tag to claim||
