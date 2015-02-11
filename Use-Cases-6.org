@@ -1,0 +1,11 @@
+* Expense Items / Receipts
+|User Story|US06.01.01|
+|Case Name|AttachPhoto|
+|Participating Actors|Claimant|
+|Goal|Add a photo to an expense item|
+|Trigger|Claimant indicates that (s)he would like to add a photo to an expense item|
+|Precondition|The associated claim and expense item have previously been entered|
+|Postcondition|On success, the photo is attached to the expense item|
+|Flow|1. System starts camera app|
+||2. Claimant takes photo of receipt|
+||3. System returns to travel expense app, saves photo, and adds it to the expense item|
