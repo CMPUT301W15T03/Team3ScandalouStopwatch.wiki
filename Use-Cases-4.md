@@ -411,25 +411,32 @@ Get clarification from prof for definition of minimum on Wednesday.
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">Have minimal required navigation in the user interface for adding an expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">Claimant long presses an claim and then selects add Expense option.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">Claimant knows which claim they want to add the new expense to and that expenses details.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">The expense list for the specified claim is updated with the new expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li></li>
+            <li>System displays all current claims.</li>
+            <li>Claimant long presses claim.</li>'
+            <li>System menu appears with options to view/edit claim, delete claim or add expense to claim.</li>
+            <li>Claimant presses add expense button.</li>
+            <li>System prompts Claimant to enter the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
+            <li>Claimant fills in the fields, category and unit of currency are spinners.</li>
+            <li>Claimant presses button to add the expense to the claim.</li>
+            <li>System displays Expense List with newly created Expense within the list.</li>
         </ol>
     </td>
   </tr>
