@@ -1,71 +1,61 @@
 * Expense Claims / Statuses
 |User Story|US07.01.01|
-|Case Name|TagClaim|
+|Case Name|SubmitClaimForApproval|
 |Participating Actors|Claimant|
-|Goal|Add a tag to an existing claim|
-|Trigger|Claimant wishes to add a tag to a claim|
-|Precondition|The tag and the claim have previously been entered|
-|Postcondition|On success, the claim is labelled with that tag|
-|Flow|1. Claimant views information for that claim|
-||2. Claimant indicates that (s)he would like to add a tag|
-||3. System displays list of entered tags|
-||4. Claimant chooses desired tag|
-||5. System adds tag to claim|
-
+|Goal|Claimant submits a claim for approval|
+|Trigger|Claimant views a claim |
+|Precondition|Claims exist in the history|
+|Postcondition|On success, claim is submitted|
+|Flow|1. Claimant access view claim activity |
+||2. System lists expense items|
+||3.Claimant chooses submit option |
+||4. system returns message|
 
 |User Story|US07.02.01|
-|Case Name|ManageTags|
+|Case Name|IncompleteSubmitWarning|
 |Participating Actors|Claimant|
-|Goal|View list of entered tags and add, rename, and delete tags|
-|Trigger|Claimant goes to tag management screen|
-|Precondition|Tag(s) have previously been entered|
-|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
-|Flow|1. System displays list of entered tags|
-||2. Claimant indicates that (s)he would like to make a new tag|
-||3. System prompts for tag name|
-||4. Claimant enters tag name|
-||5. System adds tag to tag list|
-||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
-
-
+|Goal|Claimant sees pop up warning|
+|Trigger|Claimant submits claim|
+|Precondition|Claims exist in the history/Claim has expense/expense items are incomplete|
+|Postcondition|On success, popup warning is displayed|
+|Flow|1. Claimant chooses submit option |
+||2. System revises claims fields|
+||3.System revises expense items fields |
+||4.System prompts message with name of incomplete field|
 
 |User Story|US07.03.01|
-|Case Name|FilterClaims|
-|Participating Actors|Claimant|
-|Goal|Filter claim list for specific tag(s)|
-|Trigger|Claimant indicates that (s)he would like to filter the claim list|
-|Precondition|Tag(s) and claim(s) have previously been entered|
-|Postcondition|On success, the claim list only displays claims that match the filter tag(s)|
-|Flow|1. System displays list of entered tags|
-||2. Claimant selects desired filter tag(s)|
-||3. System displays list of claims that match one or more of the filter tag(s)|
-
+|Case Name|NotApprovedClaim|
+|Participating Actors|Claimant, Approver|
+|Goal|Claimant sees claim status change|
+|Trigger|Claimer submits claim succesfully|
+|Precondition|Claimant submitted claim|
+|Postcondition|On success, claim status denotes returned, changes allowed|
+|Flow|1. Claimant submits claim|
+||2. System checks if claim is succesfully submitted|
+||3. Approver denies claim|
+||3. System changes status to returned|
+||3. Claimant sees claim status, changes allowed|
 
 |User Story|US07.04.01|
-|Case Name|ManageTags|
+|Case Name|ApprovedClaim|
 |Participating Actors|Claimant|
-|Goal|View list of entered tags and add, rename, and delete tags|
-|Trigger|Claimant goes to tag management screen|
-|Precondition|Tag(s) have previously been entered|
-|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
-|Flow|1. System displays list of entered tags|
-||2. Claimant indicates that (s)he would like to make a new tag|
-||3. System prompts for tag name|
-||4. Claimant enters tag name|
-||5. System adds tag to tag list|
-||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
-
+|Goal|Claimant sees claim staus change|
+|Trigger|Claimer submits claim succesfully|
+|Precondition|Claimant submitted claim|
+|Postcondition|On success, claim status denotes approved,no changes allowed|
+|Flow|1. Claimant Submits Claims|
+||2. System checks if claim is succesfully submitted|
+||3. Approver approves claim|
+||4. System changes status to approved|
+||5. Claimant sees claim status, no changes allowed|
 
 |User Story|US07.05.01|
-|Case Name|ManageTags|
+|Case Name|ApproverInformation|
 |Participating Actors|Claimant|
-|Goal|View list of entered tags and add, rename, and delete tags|
-|Trigger|Claimant goes to tag management screen|
-|Precondition|Tag(s) have previously been entered|
-|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
-|Flow|1. System displays list of entered tags|
-||2. Claimant indicates that (s)he would like to make a new tag|
-||3. System prompts for tag name|
-||4. Claimant enters tag name|
-||5. System adds tag to tag list|
-||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
+|Goal|Claimant sees approver information|
+|Trigger|Claimer submits claim succesfully|
+|Precondition|Approver approved or did not approved claim,returned a claim|
+|Postcondition|On success, information about approver is displayed|
+|Flow|1. Claimant views approved claim|
+||2. Claimant chooses view approver option|
+||3. system shows information of approver|
