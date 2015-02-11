@@ -508,7 +508,7 @@
             <dd>4.3. Return to step 1.</dd>
             <dd>7.1. Required fields are not filled or in wrong format.</dd>
             <dd>7.2. System prompts Claimant which fields need filling or editing.</dd>
-            <dd>7.3. Return to step 2.</dd>
+            <dd>7.3. Return to step 1.</dd>
        </dl>
     </td>
   </tr>
