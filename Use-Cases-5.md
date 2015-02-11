@@ -1,4 +1,4 @@
-# Expense Claims / Overall - Use Cases
+# Expense Items / Listing - Use Cases
 * [UC 05.01.01][05.01.01]
 
 [05.01.01]: #05.01.01
