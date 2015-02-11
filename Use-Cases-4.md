@@ -4,6 +4,7 @@
 * [UC 04.03.01][04.03.01]
 * [UC 04.04.01][04.04.01]
 * [UC 04.05.01][04.05.01]
+* [UC 04.05.02][04.05.02]
 * [UC 04.06.01][04.06.01]
 * [UC 04.07.01][04.07.01]
 * [UC 04.08.01][04.08.01]
@@ -17,6 +18,7 @@
 [04.03.01]: #04.03.01
 [04.04.01]: #04.04.01
 [04.05.01]: #04.05.01
+[04.05.02]: #04.05.02
 [04.06.01]: #04.06.01
 [04.07.01]: #04.07.01
 [04.08.01]: #04.08.01
@@ -244,6 +246,54 @@
             <li>The Claimant swipes left or right on the claim they wish to view expense details for.</li>
             <li>System displays the expense list for that claim.</li>
             <li>The Claimant can find the expense they want and see the details on the expense list for that claim itself.</li>
+        </ol>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 04.05.02 -->
+<a name="04.05.02"></a> 
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 04.05.02</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">Display all of the details of an expense.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant views expense details for an expense by long clicking on an expense and selecting edit option.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows the claim and expense from that claim that they want to view the details for.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The expense details are shown to the user.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System shows the Claimant their current list of claims.</li>
+            <li>The Claimant swipes left or right on the claim they wish to view expense details for.</li>
+            <li>System displays the expense list for that claim.</li>
+            <li>The Claimant long clicks on the expense they want to see the details for.</li>
+            <li>System displays an alert dialog with the edit option present.</li>
+            <li>Claimant presses edit option.</li>
+            <li>System displays details of that expense to the screen.</li>
         </ol>
     </td>
   </tr>
