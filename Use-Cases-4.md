@@ -85,32 +85,28 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Create an expense claim that records one or more destinations of travel and an associated reason for traveling to each destination.</td>
+    <td class="tg-031e">When creating or editing an expense the options for the category of the expense are air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant selects the Claim they want to add destinations to from the Claim List</td>
+    <td class="tg-031e">Claimant presses the category spinner.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows the destination they want to add and the reason for traveling to that destination.</td>
+    <td class="tg-031e">Claimant knows the category of their added expense and clicked to edit or add an expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim which had destinations added displays on its information screen that these destinations were added.</td>
+    <td class="tg-031e">The expense being edited or added is updated in the claims list of expenses.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System shows Claimant their current list of claims</li>
-            <li>Claimant selects the claim they wish to add a destination to</li>
-            <li>System shows Claimant information about the selected claim</li>
-            <li>Claimant presses the add new destination button</li>
-            <li>System prompts user to enter destination location and reason for travel</li>
-            <li>Claimant fills out fields</li>
-            <li>Claimant presses button to finish claim</li>
-            <li>System displays the selected claim with updated destination list</li>
+            <li>System prompts Claimant to enter/edit the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
+            <li>Claimant fills in the fields including picking a specified category from the category spinner</li>
+            <li>Claimant presses button to add/edit the expense to/for the claim.</li>
+            <li>System displays Expense List with newly created Expense, or updated expense, within the list.</li>
         </ol>
     </td>
   </tr>
