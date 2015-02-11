@@ -430,7 +430,7 @@ Get clarification from prof for definition of minimum on Wednesday.
     <td class="tg-031e">
         <ol>
             <li>System displays all current claims.</li>
-            <li>Claimant long presses claim.</li>'
+            <li>Claimant long presses claim.</li>
             <li>System menu appears with options to view/edit claim, delete claim or add expense to claim.</li>
             <li>Claimant presses add expense button.</li>
             <li>System prompts Claimant to enter the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
