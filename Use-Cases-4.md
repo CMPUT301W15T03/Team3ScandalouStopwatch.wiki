@@ -204,7 +204,6 @@
   </tr>
 </table>
 
-need clarification on swipe right to view expense details
 <!-- Use Case 04.05.01 -->
 <a name="04.05.01"></a> 
 <style type="text/css">
@@ -223,11 +222,11 @@ need clarification on swipe right to view expense details
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Display all of the details of a single expense.</td>
+    <td class="tg-031e">Display all of the details of an expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant swipes right (?) on the expense they want to view the details for from the expense list of a previously selected claim.</td>
+    <td class="tg-031e">Claimant views expenses of a selected claim by swiping left or right on a claim.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -241,9 +240,10 @@ need clarification on swipe right to view expense details
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System shows the Claimant their current list of expenses for their preselected claim.</li>
-            <li>The Claimant swipes right on expense they wish to view the details for.</li>
-            <li>System displays the expense details to the user.</li>
+            <li>System shows the Claimant their current list of claims.</li>
+            <li>The Claimant swipes left or right on the claim they wish to view expense details for.</li>
+            <li>System displays the expense list for that claim.</li>
+            <li>The Claimant can find the expense they want and see the details on the expense list for that claim itself.</li>
         </ol>
     </td>
   </tr>
