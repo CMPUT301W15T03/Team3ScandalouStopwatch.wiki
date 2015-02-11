@@ -1,0 +1,27 @@
+* Expense Claims / Listing
+|User Story|US02.01.01|
+|Case Name|ListAllClaims|
+|Participating Actors|Claimant|
+|Goal|claimant sees a list of all claims|
+|Trigger|Claimant goes to the main screen of the app|
+|Precondition|Claimant has added claims|
+|Postcondition|On success, a full list of all claims is displayed|
+|Flow|1.Claimant opens app|
+||2.Claimant chooses if they are claimant or approvers |
+||3.system presents claim list |
+|Exceptions|3.1. No claims listed|
+
+
+|User Story|US02.02.01|
+|Case Name|SortAllClaims|
+|Participating Actors|Claimant|
+|Goal|claimant sees a list of all claims sorted from most recent to oldest|
+|Trigger|Claimant goes to the main screen of the app|
+|Precondition|claimant has added claims|
+|Postcondition|On success, a sorted list of claims is displayed|
+|Flow|1. Claimant opens app|
+||2. Claimant chooses if they are claimant or approvers|
+||3. system sorts claim list |
+||4. system present claim list|
+|Exceptions|3.1 no claims|
+||3.2 no date in the expense items|
