@@ -1,14 +1,20 @@
 * Expense Items / Receipts
-|User Story|US06.01.01|
+|User Story|US06.01.01, US06.04.01|
 |Case Name|AttachPhoto|
 |Participating Actors|Claimant|
-|Goal|Add a photo to an expense item|
+|Goal|Add a photo(that complies with max size) to an expense item|
 |Trigger|Claimant indicates that (s)he would like to add a photo to an expense item|
 |Precondition|The associated claim and expense item have previously been entered|
 |Postcondition|On success, the photo is attached to the expense item|
 |Flow|1. System starts camera app|
 ||2. Claimant takes photo of receipt|
 ||3. System returns to travel expense app, saves photo, and adds it to the expense item|
+|Exceptions|1. No camera app installed|
+||1.1. System displays error message|
+||2. Claimant cancels photo taking|
+||2.1. System aborts photo attaching and returns to expense item view|
+||3. Photo size exceeds 65536 bytes|
+||3.1. System displays error message, discards photo, and returns to expense item view|
 
 
 |User Story|US06.02.01|
@@ -19,3 +25,13 @@
 |Precondition|A photo was previously attached to the expense item|
 |Postcondition|On success, the photo is dislayed|
 |Flow|1. System displays photo|
+
+
+|User Story|US06.03.01|
+|Case Name|DeletePhoto|
+|Participating Actors|Claimant|
+|Goal|Delete a photo attached to an expense item|
+|Trigger|Claimant indicates that (s)he would like to delete a photo attached to an expense item|
+|Precondition|A photo was previously attached to the expense item|
+|Postcondition|On success, the photo is deleted from the expense item|
+|Flow|1. System deletes photo and reinstates ablility to attach a new photo|
