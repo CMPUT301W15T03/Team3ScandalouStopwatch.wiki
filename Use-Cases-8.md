@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 08.01</th>
+    <td class="tg-031e">US 08.01, US 08.02</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Approver sees all the claims, with their respective details, that have been submitted for approval (besides those submitted by Approver).</td>
+    <td class="tg-031e">Approver sees all the claims, with their respective details, that have been submitted for approval (besides those submitted by Approver). The claims should be sorted by start date, starting with the oldest.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
