@@ -130,27 +130,28 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">View an expense claim and its details.</td>
+    <td class="tg-031e">When creating or editing an expense the options for the currency type of the expense are CAD, USD, EUR, GBP, CHF, JPY, or CNY.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant selects the claim they wish to view details for from the claim list.</td>
+    <td class="tg-031e">Claimant presses the currency spinner.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows which expense claim they wish to view.</td>
+    <td class="tg-031e">Claimant knows the currency of their added expense and clicked to edit or add an expense</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim which was selected has its details displayed on the screen.</td>
+    <td class="tg-031e">The expense being edited or added is updated in the claims list of expenses.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System shows Claimant their current list of claims</li>
-            <li>Claimant selects the claim they wish to view to</li>
-            <li>System shows Claimant information about the selected claim</li>
+            <li>System prompts Claimant to enter/edit the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
+            <li>Claimant fills in the fields including picking a specified currency from the currency spinner.</li>
+            <li>Claimant presses button to add/edit the expense to/for the claim.</li>
+            <li>System displays Expense List with newly created Expense, or updated expense, within the list.</li>
         </ol>
     </td>
   </tr>
@@ -174,36 +175,36 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Edit an expense claim if changes are still allowed.</td>
+    <td class="tg-031e">Can flag or un-flag any expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long presses the claim they wish to edit and then selects the edit button.</td>
+    <td class="tg-031e">Claimant long clicks the expense they want to flag from the expense list of a previously selected claim and presses the flag/unflag option from the alert dialog.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows which claim they wish to edit and that claim can still be changed.</td>
+    <td class="tg-031e">Claimant knows which expense from which claim they want to flag or unflag.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim details have been updated to reflect what the claimant has changed.</td>
+    <td class="tg-031e">The expense list has been updated to reflect the flag change.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System shows Claimant their current list of claims</li>
-            <li>Claimant long clicks the claim they wish to edit</li>
-            <li>System shows Claimant current information about the selected claim</li>
-            <li>Claimant presses whichever field they wish to edit</li>
-            <li>Claimant enters appropriate information for the field</li>
-            <li>Claimant presses button to finish editing claim</li>
-            <li>System displays the selected claim with updated information</li>
+            <li>System shows the Claimant their current list of expenses for the Claim they have previously selected.</li>
+            <li>Claimant long presses the expense they wish to flag/unflag.</li>
+            <li>System alert dialog pops up with the options to delete, edit or flag/unflag.</li>
+            <li>Claimant presses the flag/unflag button.</li>
+            <li>The expense is updated to be flagged or unflagged.</li>
+            <li>The expense is updated in the list to display the change.</li>
         </ol>
     </td>
   </tr>
 </table>
 
+need clarification on swipe right to view expense details
 <!-- Use Case 04.05.01 -->
 <a name="04.05.01"></a> 
 <style type="text/css">
@@ -222,28 +223,27 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Delete an expense claim if changes are still allowed.</td>
+    <td class="tg-031e">Display all of the details of a single expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long presses the claim they wish to delete from the claim list and then selects the delete button.</td>
+    <td class="tg-031e">Claimant swipes right (?) on the expense they want to view the details for from the expense list of a previously selected claim.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows which claim they wish to delete and the claim can still be changed.</td>
+    <td class="tg-031e">Claimant knows the claim and expense from that claim that they want to view the details for.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim that was deleted no longer appears in the claims list.</td>
+    <td class="tg-031e">The expense details are shown to the user.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System shows Claimant their current list of claims</li>
-            <li>Claimant long presses the claim they wish to delete</li>
-            <li>Claimant selects delete from menu that pops up</li>
-            <li>System displays list without the claim that was deleted</li>
+            <li>System shows the Claimant their current list of expenses for their preselected claim.</li>
+            <li>The Claimant swipes right on expense they wish to view the details for.</li>
+            <li>System displays the expense details to the user.</li>
         </ol>
     </td>
   </tr>
@@ -267,27 +267,31 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Save entered data so that it does not become lost.</td>
+    <td class="tg-031e">Edit an expense if changes are still allowed.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant creates, edits, or deletes a claim.</td>
+    <td class="tg-031e">Claimant long presses the expense they wish to edit and then selects the edit button.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant creates a claim or changes information about a claim.</td>
+    <td class="tg-031e">Claimant knows the expense they wish to edit, which claim it is a part of and whether the claim can be edited or not.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim will save the claim/changes made and is persistent.</td>
+    <td class="tg-031e">The expense which was selected has its details displayed on the screen.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>Claimant creates/edits/deletes a claim</li>
-            <li>System updates information about the claim</li>
-            <li>System saves information about the claim</li>
+            <li>System shows the Claimant their current list of expenses for their preselected claim.</li>
+            <li>Claimant long clicks the claim they wish to edit and then selects the edit button.</li>
+            <li>System shows Claimant current information about the selected expense.</li>
+            <li>Claimant presses whichever field they wish to edit.</li>
+            <li>Claimant enters appropriate information for the field.</li>
+            <li>Claimant presses button to finish editing expense.</li>
+            <li>System displays the selected expense with updated information.</li>
         </ol>
     </td>
   </tr>
@@ -311,32 +315,34 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Save entered data so that it does not become lost.</td>
+    <td class="tg-031e">Delete an expense item if changes are still allowed.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant creates, edits, or deletes a claim.</td>
+    <td class="tg-031e">Claimant long presses the expense they wish to delete and then selects the delete button.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant creates a claim or changes information about a claim.</td>
+    <td class="tg-031e">Claimant knows the expense they wish to delete, which claim it is a part of and whether the claim can changed or not.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim will save the claim/changes made and is persistent.</td>
+    <td class="tg-031e">The expense being deleted no longer appears in the claims list of expenses.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>Claimant creates/edits/deletes a claim</li>
-            <li>System updates information about the claim</li>
-            <li>System saves information about the claim</li>
+            <li>System shows Claimant their current list of expenses for the preselected claim.</li>
+            <li>Claimant long presses the expense they wish to delete.</li>
+            <li>Claimant selects delete from the menu that pops up.</li>
+            <li>System displays the list without the expense that was deleted.</li>
         </ol>
     </td>
   </tr>
 </table>
 
+Get clarification from prof for definition of minimum on Wednesday.
 <!-- Use Case 04.08.01 -->
 <a name="04.08.01"></a> 
 <style type="text/css">
@@ -355,27 +361,25 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">Save entered data so that it does not become lost.</td>
+    <td class="tg-031e"></td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant creates, edits, or deletes a claim.</td>
+    <td class="tg-031e"></td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant creates a claim or changes information about a claim.</td>
+    <td class="tg-031e"></td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claim will save the claim/changes made and is persistent.</td>
+    <td class="tg-031e"></td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>Claimant creates/edits/deletes a claim</li>
-            <li>System updates information about the claim</li>
-            <li>System saves information about the claim</li>
+            <li></li>
         </ol>
     </td>
   </tr>
