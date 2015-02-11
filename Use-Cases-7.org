@@ -1,5 +1,5 @@
-* Expense Claims / Tags
-|User Story|US03.01.01|
+* Expense Claims / Statuses
+|User Story|US07.01.01|
 |Case Name|TagClaim|
 |Participating Actors|Claimant|
 |Goal|Add a tag to an existing claim|
@@ -13,7 +13,7 @@
 ||5. System adds tag to claim|
 
 
-|User Story|US03.02.01|
+|User Story|US07.02.01|
 |Case Name|ManageTags|
 |Participating Actors|Claimant|
 |Goal|View list of entered tags and add, rename, and delete tags|
@@ -26,22 +26,10 @@
 ||4. Claimant enters tag name|
 ||5. System adds tag to tag list|
 ||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
-||7. System prompts for new name|
-||8. Claimant enters new name|
-||9. System renames tag and updates all claims with that tag|
-||10. Claimant indicates that (s)he would like to delete a tag in the tag list|
-||11. System prompts for confirmation|
-||12. Claimant confirms deletion|
-||13. System deletes tag and updates all claims that had that tag|
-|Exceptions|5. Tag name has already been used|
-||5.1. System displays an error message|
-||5.2. Return to step 3|
-||9. Tag name has already been used|
-||9.1. System displays an error message|
-||9.2. Return to step 7|
 
 
-|User Story|US03.03.01|
+
+|User Story|US07.03.01|
 |Case Name|FilterClaims|
 |Participating Actors|Claimant|
 |Goal|Filter claim list for specific tag(s)|
@@ -51,3 +39,33 @@
 |Flow|1. System displays list of entered tags|
 ||2. Claimant selects desired filter tag(s)|
 ||3. System displays list of claims that match one or more of the filter tag(s)|
+
+
+|User Story|US07.04.01|
+|Case Name|ManageTags|
+|Participating Actors|Claimant|
+|Goal|View list of entered tags and add, rename, and delete tags|
+|Trigger|Claimant goes to tag management screen|
+|Precondition|Tag(s) have previously been entered|
+|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
+|Flow|1. System displays list of entered tags|
+||2. Claimant indicates that (s)he would like to make a new tag|
+||3. System prompts for tag name|
+||4. Claimant enters tag name|
+||5. System adds tag to tag list|
+||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
+
+
+|User Story|US07.05.01|
+|Case Name|ManageTags|
+|Participating Actors|Claimant|
+|Goal|View list of entered tags and add, rename, and delete tags|
+|Trigger|Claimant goes to tag management screen|
+|Precondition|Tag(s) have previously been entered|
+|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
+|Flow|1. System displays list of entered tags|
+||2. Claimant indicates that (s)he would like to make a new tag|
+||3. System prompts for tag name|
+||4. Claimant enters tag name|
+||5. System adds tag to tag list|
+||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
