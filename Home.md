@@ -1,22 +1,22 @@
 # Current Tasks:
 
 Clarke Chomyc:
-* 
+* Use Cases 3, 6
 
 Josie Drozdowski:
-* 
+* Storyboad
 
 Jared Hostyn:
-* 
+* Use Cases 4
 
 Tyler Lazar:
-* 
+* Use Cases 8
 
 Miguel Ramirez:
-* 
+* Use Cases 2, 7
 
 Justin Wu:
-* Use Cases 1, 5, 9
+* ~~Use Cases 1, 5, 9~~
 * Tests for Use Cases
 
 ***
