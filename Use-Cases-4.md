@@ -327,6 +327,16 @@
         </ol>
     </td>
   </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>6.0. Claim is not allowed to be edited.</dd>
+            <dd>6.1. System displays that expense cannot be edited.</dd>
+            <dd>6.2. Return to step 3.</dd>
+       </dl>
+    </td>
+  </tr>
 </table>
 
 <!-- Use Case 04.06.01 -->
