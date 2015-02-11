@@ -392,7 +392,6 @@
   </tr>
 </table>
 
-Get clarification from prof for definition of minimum on Wednesday.
 <!-- Use Case 04.08.01 -->
 <a name="04.08.01"></a> 
 <style type="text/css">
