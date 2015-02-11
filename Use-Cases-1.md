@@ -135,6 +135,17 @@
 
 <!-- Use Case 01.03.01 -->
 <a name="01.03.01"></a> 
+### UC 01.03.01 Test Cases:
+    public void testClaimDisplayed() {
+        ViewClaimActivity activity = startWithClaim();
+        View allViews = activity.getWindow().getDecorView();
+        TextView claimName = (TextView) activity.findViewById(R.id.claimNameText);
+        TextView startDate = (TextView) activity.findViewById(R.id.startDateText);
+        TextView endDate = (TextView) activity.findViewById(R.id.endDateText);
+        ViewAsserts.assertOnScreen(allViews, (View) claimName);
+        ViewAsserts.assertOnScreen(allViews, (View) startDate);
+        ViewAsserts.assertOnScreen(allViews, (View) endDate);
+    }
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
