@@ -58,11 +58,10 @@
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System prompts Claimant to enter name, starting date, and ending date</li>
-            <li>Claimant fills in the fields</li>
-            <li>Claimant presses button to make new claim</li>
-            <li>System displays Claim List with newly created Claim within the list</li>
-
+            <li>System prompts Claimant to enter the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
+            <li>Claimant fills in the fields, category and unit of currency are spinners.</li>
+            <li>Claimant presses button to add the expense to the claim.</li>
+            <li>System displays Expense List with newly created Expense within the list.</li>
         </ol>
     </td>
   </tr>
