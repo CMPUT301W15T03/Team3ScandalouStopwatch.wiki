@@ -1,4 +1,4 @@
-8 Expense Claims / Approval - Use Cases
+# Expense Claims / Approval - Use Cases
 
 # Contents
 * [UC 08.01.01][08.01.01]
