@@ -67,6 +67,16 @@
         </ol>
     </td>
   </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.0. Required fields are not filled or in wrong format.</dd>
+            <dd>3.1. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>3.3. Return to step 2.</dd>
+       </dl>
+    </td>
+  </tr>
 </table>
 
 <!-- Use Case 04.02.01 -->
@@ -112,6 +122,16 @@
         </ol>
     </td>
   </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.0. Required fields are not filled or in wrong format.</dd>
+            <dd>3.1. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>3.3. Return to step 2.</dd>
+       </dl>
+    </td>
+  </tr>
 </table>
 
 <!-- Use Case 04.03.01 -->
@@ -155,6 +175,16 @@
             <li>Claimant presses button to add/edit the expense to/for the claim.</li>
             <li>System displays Expense List with newly created Expense, or updated expense, within the list.</li>
         </ol>
+    </td>
+  </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.0. Required fields are not filled or in wrong format.</dd>
+            <dd>3.1. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>3.3. Return to step 2.</dd>
+       </dl>
     </td>
   </tr>
 </table>
