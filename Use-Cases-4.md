@@ -331,7 +331,7 @@
     <th align="Left" class="tg-031e">Exceptions:</td>
     <td class="tg-031e">
        <dl>
-            <dd>6.0. Claim is not allowed to be edited.</dd>
+            <dd>6.0. Claim is not allowed to be modified.</dd>
             <dd>6.1. System displays that expense cannot be edited.</dd>
             <dd>6.2. Return to step 3.</dd>
        </dl>
@@ -385,6 +385,16 @@
         </ol>
     </td>
   </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>2.0. Claim is not allowed to be modified.</dd>
+            <dd>2.1. System displays that expense cannot be edited.</dd>
+            <dd>2.2. Return to step 1.</dd>
+       </dl>
+    </td>
+  </tr>
 </table>
 
 <!-- Use Case 04.07.01 -->
@@ -428,6 +438,16 @@
             <li>Claimant selects delete from the menu that pops up.</li>
             <li>System displays the list without the expense that was deleted.</li>
         </ol>
+    </td>
+  </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.0. Claim is not allowed to be modified.</dd>
+            <dd>3.1. System displays that expense cannot be deleted.</dd>
+            <dd>3.2. Return to step 1.</dd>
+       </dl>
     </td>
   </tr>
 </table>
@@ -477,6 +497,19 @@
             <li>Claimant presses button to add the expense to the claim.</li>
             <li>System displays Expense List with newly created Expense within the list.</li>
         </ol>
+    </td>
+  </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>4.1. Claim is not allowed to be modified.</dd>
+            <dd>4.2. System prompts Claimant that claim cannot be modified.</dd>
+            <dd>4.3. Return to step 1.</dd>
+            <dd>7.1. Required fields are not filled or in wrong format.</dd>
+            <dd>7.2. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>7.3. Return to step 2.</dd>
+       </dl>
     </td>
   </tr>
 </table>
