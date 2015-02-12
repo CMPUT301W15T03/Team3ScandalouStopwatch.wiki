@@ -14,31 +14,55 @@
 
 
 |User Story|US03.02.01|
-|Case Name|ManageTags|
+|Case Name|ViewTags|
 |Participating Actors|Claimant|
-|Goal|View list of entered tags and add, rename, and delete tags|
+|Goal|View list of entered tags|
 |Trigger|Claimant goes to tag management screen|
 |Precondition|Tag(s) have previously been entered|
-|Postcondition|On success, the claimant has viewed the tag list and edited the tags as desired|
+|Postcondition|On success, the claimant has viewed the tag list|
 |Flow|1. System displays list of entered tags|
-||2. Claimant indicates that (s)he would like to make a new tag|
-||3. System prompts for tag name|
-||4. Claimant enters tag name|
-||5. System adds tag to tag list|
-||6. Claimant indicates that (s)he would like to rename a tag in the tag list|
-||7. System prompts for new name|
-||8. Claimant enters new name|
-||9. System renames tag and updates all claims with that tag|
-||10. Claimant indicates that (s)he would like to delete a tag in the tag list|
-||11. System prompts for confirmation|
-||12. Claimant confirms deletion|
-||13. System deletes tag and updates all claims that had that tag|
-|Exceptions|5. Tag name has already been used|
-||5.1. System displays an error message|
-||5.2. Return to step 3|
-||9. Tag name has already been used|
-||9.1. System displays an error message|
-||9.2. Return to step 7|
+
+
+|User Story|US03.02.01|
+|Case Name|AddTag|
+|Participating Actors|Claimant|
+|Goal|Add a new tag to the tag list|
+|Trigger|Claimant indicates that (s)he would like to make a new tag|
+|Precondition|None|
+|Postcondition|On success, a new tag has been added to the tag list|
+|Flow|1. System prompts for tag name|
+||2. Claimant enters tag name|
+||3. System adds tag to tag list|
+|Exceptions|3. Tag name has already been used|
+||3.1. System displays an error message|
+||3.2. Return to step 1|
+
+
+|User Story|US03.02.01|
+|Case Name|RenameTag|
+|Participating Actors|Claimant|
+|Goal|Rename a tag in the tag list|
+|Trigger|Claimant indicates that (s)he would like to rename a tag in the tag list|
+|Precondition|A tag has previously been entered|
+|Postcondition|On success, a tag in the tag list has been renamed|
+|Flow|1. System prompts for new name|
+||2. Claimant enters new name|
+||3. System renames tag and updates all claims with that tag|
+|Exceptions|3. Tag name has already been used|
+||3.1. System displays an error message|
+||3.2. Return to step 1|
+
+
+|User Story|US03.02.01|
+|Case Name|DeleteTag|
+|Participating Actors|Claimant|
+|Goal|Delete a tag in the tag list|
+|Trigger|Claimant indicates that (s)he would like to delete a tag in the tag list|
+|Precondition|A tag has previously been entered|
+|Postcondition|On success, a tag has been deleted from the tag list|
+|Flow|1. System prompts for confirmation|
+||2. Claimant confirms deletion|
+||3. System deletes tag and updates all claims that had that tag|
 
 
 |User Story|US03.03.01|
