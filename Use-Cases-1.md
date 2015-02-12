@@ -343,6 +343,22 @@
 
 <!-- Use Case 01.06.01 -->
 <a name="01.06.01"></a> 
+### UC 01.06.01 Test Cases:
+	public void testSavedData() {
+		String name = "Justin";
+		Date sDate = new Date(123);
+		Date eDate = new Date(456);
+		ClaimList claims = new ClaimList();
+		Claim claim = new Claim(name, sDate, eDate); 
+		claims.add(claim);
+		claims.saveList();
+
+		ClaimList claims2 = new ClaimList();
+		claims2.loadList();
+
+		assertEquals("Two claim lists are not equal", claims, claims2);
+	}
+
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
