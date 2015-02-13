@@ -35,7 +35,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.01.01</th>
+    <td class="tg-031e">UC 01.01.01 - NewClaim</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -94,7 +94,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.02.01</th>
+    <td class="tg-031e">UC 01.02.01 - AddDestinaion</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -155,7 +155,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.03.01</th>
+    <td class="tg-031e">UC 01.03.01 / ClaimDisplayed</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -234,7 +234,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.04.01</th>
+    <td class="tg-031e">UC 01.04.01 - Edit Claim</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -273,7 +273,7 @@
 </table>
 
 <!-- Use Case 01.05.01 -->
-<a name="01.05.01"></a> 
+<a name="01.05.01"></a> testCantEditClaim
 ### UC 01.05.01 Test Cases:
     public void testCantDeleteClaim() {
         String name = "test";
@@ -306,7 +306,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.05.01</th>
+    <td class="tg-031e">UC 01.05.01 - Delete Claim</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -367,7 +367,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.06.01</th>
+    <td class="tg-031e">UC 01.06.01 -SavedData</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -383,7 +383,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant creates a claim or changes information about a claim.</td>
+    <td class="tg-031e">Claimant creates a claim or changes informtestCantEditClaimation about a claim.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
