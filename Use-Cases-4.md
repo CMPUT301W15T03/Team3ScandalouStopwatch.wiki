@@ -1,15 +1,15 @@
 # Contents
-* [UC 04.01.01][04.01.01]
-* [UC 04.02.01][04.02.01]
-* [UC 04.02.02][04.02.02]
-* [UC 04.03.01][04.03.01]
-* [UC 04.03.02][04.03.02]
-* [UC 04.04.01][04.04.01]
-* [UC 04.05.01][04.05.01]
-* [UC 04.05.02][04.05.02]
-* [UC 04.06.01][04.06.01]
-* [UC 04.07.01][04.07.01]
-* [UC 04.08.01][04.08.01]
+* [AddExpense][04.01.01]
+* [AddExpenseCategory][04.02.01]
+* [EditExpenseCategory][04.02.02]
+* [AddExpenseCurrency][04.03.01]
+* [EditExpenseCurrency][04.03.02]
+* [FlagExpense][04.04.01]
+* [ListExpenseDetails][04.05.01]
+* [SpecificExpenseDetails][04.05.02]
+* [EditExpense][04.06.01]
+* [DeleteExpense][04.07.01]
+* [MinNavigationAddExpense][04.08.01]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
@@ -618,7 +618,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">MinNavigateExpense</th>
+    <td class="tg-031e">MinNavigateAddExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
