@@ -37,8 +37,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.01.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.01.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -92,8 +92,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.02.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.02.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -147,8 +147,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.02.02</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.02.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -202,8 +202,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.03.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.03.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -257,8 +257,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.03.02</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.03.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -312,8 +312,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.04.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.04.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -358,8 +358,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.05.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.05.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -403,8 +403,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.05.02</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">UC 04.05.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -459,8 +459,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.06.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.06.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -518,8 +518,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.07.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.07.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -573,8 +573,8 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 04.08.01</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.08.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
