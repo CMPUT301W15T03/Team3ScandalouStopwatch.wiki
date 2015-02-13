@@ -436,8 +436,6 @@
     <td class="tg-031e">
         <p>1.1 Approver is Claimant for the chosen claim.</p>
         <p>1.2 System displays that the claim cannot be commented.</p>  
-    </td>
-    <td class="tg-031e">
         <p>2.1 Field is filled in incorrectly.</p>
         <p>2.2 System informs Approver of this.</p> 
         <p>2.3 Return to step 2.</p>        
@@ -491,8 +489,8 @@
         <ol>
             <li>System prompts Approver for a comment by showing the old comment as editable.</li>        
             <li>Approver writes a new comment.</li>
-      			<li>System saves the new comment over the old one.</li>
-      			<li>System updates the claim view.</li>
+      	    <li>System saves the new comment over the old one.</li>
+      	    <li>System updates the claim view.</li>
         </ol>
     </td>
   </tr>
@@ -500,9 +498,7 @@
     <th align="Left" class="tg-031e">Exceptions:</td>
     <td class="tg-031e">
         <p>1.1 Approver is Claimant for the chosen claim.</p>
-        <p>1.2 System displays that the claim cannot be commented.</p>  
-    </td>  
-    <td class="tg-031e">
+        <p>1.2 System displays that the claim cannot be commented.</p>
         <p>2.1 Field is filled in incorrectly.</p>
         <p>2.2 System informs Approver of this.</p> 
         <p>2.3 Return to step 2.</p>        
