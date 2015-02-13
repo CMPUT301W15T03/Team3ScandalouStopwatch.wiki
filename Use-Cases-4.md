@@ -436,7 +436,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">EditExpenseDetails</th>
+    <td class="tg-031e">SpecificExpenseDetails</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
