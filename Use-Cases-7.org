@@ -11,6 +11,8 @@
 ||3.Claimant chooses submit option |
 ||4. system returns message|
 
+
+
 |User Story|US07.02.01|
 |Case Name|IncompleteSubmitWarning|
 |Participating Actors|Claimant|
@@ -22,6 +24,8 @@
 ||2. System revises claims fields|
 ||3.System revises expense items fields |
 ||4.System prompts message with name of incomplete field|
+
+
 
 |User Story|US07.03.01|
 |Case Name|NotApprovedClaim|
@@ -36,6 +40,8 @@
 ||3. System changes status to returned|
 ||3. Claimant sees claim status, changes allowed|
 
+
+
 |User Story|US07.04.01|
 |Case Name|ApprovedClaim|
 |Participating Actors|Claimant|
@@ -48,6 +54,8 @@
 ||3. Approver approves claim|
 ||4. System changes status to approved|
 ||5. Claimant sees claim status, no changes allowed|
+
+
 
 |User Story|US07.05.01|
 |Case Name|ApproverInformation|
