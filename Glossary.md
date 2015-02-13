@@ -7,16 +7,16 @@ Claim Tracker is the working title of this app. It is an Android application mad
 A user of Claim Tracker is either a Claimant or an Approver (any user can be both, but not at the same time). A user may access any feature of Claim Tracker so long as they are on the appropriate setting (Claimant or Approver).
 
 ### Claimant
-A Claimant is a user with access to the following features: creating new claims, editing viable claims, deleting viable claims, adding/deleting/editing expenses on viable claims, viewing all claims and expenses, sending claims for approval. A Claimant may not: edit/delete non-viable claims, add/delete/edit expenses on non-viable claims, approve claims.
+A Claimant is a user with access to the following features: creating new claims, editing viable claims, deleting viable claims, adding/deleting/editing expenses on viable claims, viewing all claims and expenses, sending claims for approval. A Claimant may not: edit/delete non-viable claims, add/delete/edit expenses on non-viable claims, approve/return claims.
 
 ### Approver
-An Approver is a user with access to the following features: viewing all claims and expenses, marking claims as approved. An Approver may not create, edit, or delete claims. 
+An Approver is a user with access to the following features: viewing all claims and expenses, marking claims as approved or returned, adding comments to claims. An Approver may not create, edit, or delete claims. 
 
 ### Claim
 A claim is a statement containing a name, location(s), starting and ending date(s), a description, a status, and a list of expenses, which includes a total of each currency spent.
 
 ### Name(Claim)
-A claim name is the name provided by the Claimant for a particula claim.
+A claim name is the name provided by the Claimant for a particular claim.
 
 ### Location(s)
 A location is the geographical place where the Claimant is travelling to. 
@@ -34,13 +34,13 @@ A viable claim is a claim which is neither pending approval nor approved, ie. ha
 An expense is another kind of statement that belongs to a claim. It contains a name, category, date, description, monetary amount, and type of currency.
 
 ### Name (Expense)
-A name is the name provided by the Claimant for a particula claim.
+A name is the name provided by the Claimant for a particular expense.
 
 ### Category
 A category is the type of activity in which the claimant expends a particular type of currency.
 
 ### Date (Expense)
-A date is the date the expense was made
+A date is the date the expense was made.
 
 ### Description
 A description is a short statement that explains the activity in which the claimant spent currency.
@@ -52,8 +52,4 @@ A monetary amount is the quantity of a particular currency that is spent in the 
 A type of currency is the particular currency that is used in the location where the claimant made the expense.
 
 ### Status
-The status of a claim is one of three options: unsent, pending approval, or approved. Only Approvers have the power to approve a claim, and only Claimants have the power to send a claim to an Approver for approval.
-
-
-
-
+The status of a claim is one of four options: in progress, pending approval, returned, or approved. Only Approvers have the power to approve or return a claim, and only Claimants have the power to send a claim to an Approver for approval.
