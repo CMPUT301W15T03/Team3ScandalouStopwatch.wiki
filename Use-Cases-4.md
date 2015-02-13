@@ -325,7 +325,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long clicks the expense they want to flag from the expense list of a previously selected claim and presses the flag/unflag option from the alert dialog.</td>
+    <td class="tg-031e">Claimant initiates changing the flag status of an expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -340,9 +340,8 @@
     <td class="tg-031e">
         <ol>
             <li>System shows the Claimant their current list of expenses for the Claim they have previously selected.</li>
-            <li>Claimant long presses the expense they wish to flag/unflag.</li>
-            <li>System alert dialog pops up with the options to delete, edit or flag/unflag.</li>
-            <li>Claimant presses the flag/unflag button.</li>
+            <li>Claimant selects the expense they wish to flag/unflag.</li>
+            <li>Claimant initiates the change of the flag status to flagged if unflagged or vice versa.</li>
             <li>The expense is updated to be flagged or unflagged.</li>
             <li>The expense is updated in the list to display the change.</li>
         </ol>
@@ -372,7 +371,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant views expenses of a selected claim by swiping left or right on a claim.</td>
+    <td class="tg-031e">Claimant views expenses of a selected claim</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -387,9 +386,9 @@
     <td class="tg-031e">
         <ol>
             <li>System shows the Claimant their current list of claims.</li>
-            <li>The Claimant swipes left or right on the claim they wish to view expense details for.</li>
+            <li>The Claimant selects which claim they want to see the expenses for.</li>
             <li>System displays the expense list for that claim.</li>
-            <li>The Claimant can find the expense they want and see the details on the expense list for that claim itself.</li>
+            <li>The Claimant can find the expense they want and see the details.</li>
         </ol>
     </td>
   </tr>
@@ -417,7 +416,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant views expense details for an expense by long clicking on an expense and selecting edit option.</td>
+    <td class="tg-031e">Claimant views expense details for an expense by initiating expense editing.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -432,11 +431,9 @@
     <td class="tg-031e">
         <ol>
             <li>System shows the Claimant their current list of claims.</li>
-            <li>The Claimant swipes left or right on the claim they wish to view expense details for.</li>
+            <li>The Claimant selects which claim they wish to view expense details for.</li>
             <li>System displays the expense list for that claim.</li>
-            <li>The Claimant long clicks on the expense they want to see the details for.</li>
-            <li>System displays an alert dialog with the edit option present.</li>
-            <li>Claimant presses edit option.</li>
+            <li>The Claimant initiates editing for an expense.</li>
             <li>System displays details of that expense to the screen.</li>
         </ol>
     </td>
@@ -445,9 +442,9 @@
     <th align="Left" class="tg-031e">Exceptions:</td>
     <td class="tg-031e">
        <dl>
-            <dd>6.0. Claim is not allowed to be modified.</dd>
-            <dd>6.1. System displays that expense cannot be edited.</dd>
-            <dd>6.2. Return to step 3.</dd>
+            <dd>4.0. Claim is not allowed to be modified.</dd>
+            <dd>4.1. System displays that expense cannot be edited.</dd>
+            <dd>4.2. Return to step 3.</dd>
        </dl>
     </td>
   </tr>
@@ -475,22 +472,23 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long presses the expense they wish to edit and then selects the edit button.</td>
+    <td class="tg-031e">Claimant initiates editing for expense they wish to edit.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows the expense they wish to edit, which claim it is a part of and whether the claim can be edited or not.</td>
+    <td class="tg-031e">Claimant knows the expense they wish to edit and which claim it is a part of.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The expense which was selected has its details displayed on the screen.</td>
+    <td class="tg-031e">The expense is updated with the new given information.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
             <li>System shows the Claimant their current list of expenses for their preselected claim.</li>
-            <li>Claimant long clicks the claim they wish to edit and then selects the edit button.</li>
+            <li>Claimant selects the expense they wish to edit.</li>
+            <li>Claimant initiates editing the expense.</li>
             <li>System shows Claimant current information about the selected expense.</li>
             <li>Claimant presses whichever field they wish to edit.</li>
             <li>Claimant enters appropriate information for the field.</li>
@@ -503,9 +501,9 @@
     <th align="Left" class="tg-031e">Exceptions:</td>
     <td class="tg-031e">
        <dl>
-            <dd>2.0. Claim is not allowed to be modified.</dd>
-            <dd>2.1. System displays that expense cannot be edited.</dd>
-            <dd>2.2. Return to step 1.</dd>
+            <dd>3.0. Claim is not allowed to be modified.</dd>
+            <dd>3.1. System displays that expense cannot be edited.</dd>
+            <dd>3.2. Return to step 1.</dd>
        </dl>
     </td>
   </tr>
@@ -533,24 +531,24 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long presses the expense they wish to delete and then selects the delete button.</td>
+    <td class="tg-031e">Claimant initiates deletion for expense they wish to delete.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows the expense they wish to delete, which claim it is a part of and whether the claim can changed or not.</td>
+    <td class="tg-031e">Claimant knows the expense they wish to delete and which claim it is a part of.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The expense being deleted no longer appears in the claims list of expenses.</td>
+    <td class="tg-031e">The expense is removed from the expense list of a claim and never displayed again.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
             <li>System shows Claimant their current list of expenses for the preselected claim.</li>
-            <li>Claimant long presses the expense they wish to delete.</li>
-            <li>Claimant selects delete from the menu that pops up.</li>
-            <li>System displays the list without the expense that was deleted.</li>
+            <li>Claimant selects the expense they wish to delete.</li>
+            <li>Claimant initiates deletion.</li>
+            <li>System displays the expenses without the expense that was deleted.</li>
         </ol>
     </td>
   </tr>
@@ -588,7 +586,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant long presses an claim and then selects add Expense option.</td>
+    <td class="tg-031e">Claimant selects a claim and then adds an expense to it.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -603,13 +601,12 @@
     <td class="tg-031e">
         <ol>
             <li>System displays all current claims.</li>
-            <li>Claimant long presses claim.</li>
-            <li>System menu appears with options to view/edit claim, delete claim or add expense to claim.</li>
-            <li>Claimant presses add expense button.</li>
-            <li>System prompts Claimant to enter the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
-            <li>Claimant fills in the fields, category and unit of currency are spinners.</li>
-            <li>Claimant presses button to add the expense to the claim.</li>
-            <li>System displays Expense List with newly created Expense within the list.</li>
+            <li>Claimant selects the claim they want to add an expense to.</li>
+            <li>Claimant initiates adding a new expense to claim.</li>
+            <li>System prompts Claimant to enter expense information.</li>
+            <li>Claimant fills in the fields.</li>
+            <li>Claimant confirms expense addition.</li>
+            <li>System displays expenses of the claim.</li>
         </ol>
     </td>
   </tr>
@@ -617,12 +614,12 @@
     <th align="Left" class="tg-031e">Exceptions:</td>
     <td class="tg-031e">
        <dl>
-            <dd>4.1. Claim is not allowed to be modified.</dd>
-            <dd>4.2. System prompts Claimant that claim cannot be modified.</dd>
-            <dd>4.3. Return to step 1.</dd>
-            <dd>7.1. Required fields are not filled or in wrong format.</dd>
-            <dd>7.2. System prompts Claimant which fields need filling or editing.</dd>
-            <dd>7.3. Return to step 1.</dd>
+            <dd>3.1. Claim is not allowed to be modified.</dd>
+            <dd>3.2. System prompts Claimant that claim cannot be modified.</dd>
+            <dd>3.3. Return to step 1.</dd>
+            <dd>5.1. Required fields are not filled or in wrong format.</dd>
+            <dd>5.2. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>5.3. Return to step 1.</dd>
        </dl>
     </td>
   </tr>
