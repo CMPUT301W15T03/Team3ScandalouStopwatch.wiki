@@ -41,6 +41,10 @@
     <td class="tg-031e">US 04.01.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">AddExpense</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -94,6 +98,10 @@
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
     <td class="tg-031e">US 04.02.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">AddExpenseCategory</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -151,6 +159,10 @@
     <td class="tg-031e">US 04.02.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">EditExpenseCategory</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -204,6 +216,10 @@
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
     <td class="tg-031e">US 04.03.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">AddExpenseCurrency</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -261,6 +277,10 @@
     <td class="tg-031e">US 04.03.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">EditExpenseCurrency</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -316,6 +336,10 @@
     <td class="tg-031e">US 04.04.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">FlagExpense</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -362,6 +386,10 @@
     <td class="tg-031e">US 04.05.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">ListExpenseDetails</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -405,6 +433,10 @@
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
     <td class="tg-031e">UC 04.05.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">EditExpenseDetails</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -461,6 +493,10 @@
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
     <td class="tg-031e">US 04.06.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">EditExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -522,6 +558,10 @@
     <td class="tg-031e">US 04.07.01</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">DeleteExpense</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -575,6 +615,10 @@
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
     <td class="tg-031e">US 04.08.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">MinNavigateExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
