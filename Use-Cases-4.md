@@ -1,6 +1,7 @@
 # Contents
 * [UC 04.01.01][04.01.01]
 * [UC 04.02.01][04.02.01]
+* [UC 04.02.02][04.02.02]
 * [UC 04.03.01][04.03.01]
 * [UC 04.04.01][04.04.01]
 * [UC 04.05.01][04.05.01]
@@ -15,6 +16,7 @@
 
 [04.01.01]: #04.01.01
 [04.02.01]: #04.02.01
+[04.02.02]: #04.02.02
 [04.03.01]: #04.03.01
 [04.04.01]: #04.04.01
 [04.05.01]: #04.05.01
@@ -46,7 +48,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant presses the New Expense button.</td>
+    <td class="tg-031e">Claimant initiates expense addition to a claim.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -54,16 +56,16 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">A New Expense with the specified date, category, a textual description, amount spent, and unit of currency is added to the preselected Claim's list of expenses and is displayed in the expense list screen.</td>
+    <td class="tg-031e">A New Expense with the specified date, category, a textual description, amount spent, and unit of currency is added to the preselected Claim's list of expenses and is displayed.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System prompts Claimant to enter the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
-            <li>Claimant fills in the fields, category and unit of currency are spinners.</li>
-            <li>Claimant presses button to add the expense to the claim.</li>
-            <li>System displays Expense List with newly created Expense within the list.</li>
+            <li>System prompts Claimant to enter expense information.</li>
+            <li>Claimant fills in the fields.</li>
+            <li>Claimant initiates adding the expense to the claim's list.</li>
+            <li>System displays expenses for the claim.</li>
         </ol>
     </td>
   </tr>
@@ -97,28 +99,83 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
-    <td class="tg-031e">When creating or editing an expense the options for the category of the expense are air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.</td>
+    <td class="tg-031e">When creating an expense the options for the category of the expense are air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Claimant presses the category spinner.</td>
+    <td class="tg-031e">Claimant goes to fill in category field of an expense.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
-    <td class="tg-031e">Claimant knows the category of their added expense and clicked to edit or add an expense.</td>
+    <td class="tg-031e">Claimant knows the category of their added expense and other details.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The expense being edited or added is updated in the claims list of expenses.</td>
+    <td class="tg-031e">The expense being added is updated in the claims list of expenses.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
-            <li>System prompts Claimant to enter/edit the date the expense occurred, the category of the expense, a textual description, amount spent and unit of currency.</li>
-            <li>Claimant fills in the fields including picking a specified category from the category spinner</li>
-            <li>Claimant presses button to add/edit the expense to/for the claim.</li>
-            <li>System displays Expense List with newly created Expense, or updated expense, within the list.</li>
+            <li>System prompts Claimant to enter expense information.</li>
+            <li>Claimant fills in the fields including picking a specified category for the category.</li>
+            <li>Claimant initiates adding the expense to the claim's list.</li>
+            <li>System displays expenses for the claim.</li>
+        </ol>
+    </td>
+  </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.0. Required fields are not filled or in wrong format.</dd>
+            <dd>3.1. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>3.3. Return to step 2.</dd>
+       </dl>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 04.02.02 -->
+<a name="04.02.02"></a> 
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 04.02.02</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">When editting an expense the options for the category of the expense are air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant goes to edit the category field of an expense.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows the category of their edited expense and other details they wish to edit.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The expense being edited is updated in the claims list of expenses.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System prompts Claimant to edit expense information.</li>
+            <li>Claimant edits wanted fields including picking a specified category for the category.</li>
+            <li>Claimant initiates editing the expense in the claim's list.</li>
+            <li>System displays expenses for the claim.</li>
         </ol>
     </td>
   </tr>
