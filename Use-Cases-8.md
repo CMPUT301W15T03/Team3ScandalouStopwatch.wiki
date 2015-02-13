@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Approver navigates to the claims list and chooses the "Submitted" filter.</td>
+    <td class="tg-031e">Approver chooses the "Approver" option on the claim list.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -110,7 +110,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
-    <td class="tg-031e">Approver navigates to the claims list and chooses the "Submitted" filter.</td>
+    <td class="tg-031e">Approver chooses the "Approver" option on the claim list.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Precondition:</td>
@@ -168,13 +168,14 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Postcondition:</td>
-    <td class="tg-031e">The claims list is sorted by travel start date, starting with the oldest.</td>
+    <td class="tg-031e">The claims list is sorted by travel start date, starting with the oldest, and the list view is updated.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Flow:</td>
     <td class="tg-031e">
         <ol>
             <li>System sorts the claims list by travel start date, starting with the oldest.</li>
+            <li>System updates the list view.</li>
         </ol>
     </td>
   </tr>
