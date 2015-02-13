@@ -155,7 +155,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.03.01 / ClaimDisplayed</th>
+    <td class="tg-031e">UC 01.03.01 - ClaimDisplayed</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -367,7 +367,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.06.01 -SavedData</th>
+    <td class="tg-031e">UC 01.06.01 - SavedData</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
