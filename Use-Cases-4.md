@@ -45,6 +45,10 @@
     <td class="tg-031e">AddExpense</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testCreateExpense in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -102,6 +106,10 @@
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">AddExpenseCategory</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseCategories in ExpenseOverallTests.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -163,6 +171,10 @@
     <td class="tg-031e">EditExpenseCategory</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseCategories in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -220,6 +232,10 @@
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">AddExpenseCurrency</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseCurrency in ExpenseOverallTests.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -281,6 +297,10 @@
     <td class="tg-031e">EditExpenseCurrency</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseCurrency in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -340,6 +360,10 @@
     <td class="tg-031e">FlagExpense</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseFlag in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -390,6 +414,10 @@
     <td class="tg-031e">ListExpenseDetails</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseDetails in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -437,6 +465,10 @@
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">SpecificExpenseDetails</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseDetails in ExpenseOverallTests.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -497,6 +529,10 @@
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">EditExpense</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseEdit in ExpenseOverallTests.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -562,6 +598,10 @@
     <td class="tg-031e">DeleteExpense</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseDelete in ExpenseOverallTests.java</th>
+  </tr>
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
@@ -619,6 +659,10 @@
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">MinNavigateAddExpense</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">JUnit Test:</th>
+    <td class="tg-031e">testExpenseNavigation in ExpenseOverallTests.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
