@@ -661,9 +661,9 @@
             <dd>3.1. Claim is not allowed to be modified.</dd>
             <dd>3.2. System prompts Claimant that claim cannot be modified.</dd>
             <dd>3.3. Return to step 1.</dd>
-            <dd>5.1. Required fields are not filled or in wrong format.</dd>
-            <dd>5.2. System prompts Claimant which fields need filling or editing.</dd>
-            <dd>5.3. Return to step 1.</dd>
+            <dd>6.1. Required fields are not filled or in wrong format.</dd>
+            <dd>6.2. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>6.3. Return to step 1.</dd>
        </dl>
     </td>
   </tr>
