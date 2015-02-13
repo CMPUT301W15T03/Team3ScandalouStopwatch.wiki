@@ -45,7 +45,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 05.01.01</th>
+    <td class="tg-031e">UC 05.01.01 - ExpenseDisplayed</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
