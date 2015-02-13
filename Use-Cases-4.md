@@ -357,7 +357,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.05.01 - FlagExpense</th>
+    <td class="tg-031e">UC 04.06.01 - FlagExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
@@ -411,7 +411,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.06.01 - ListExpenseDetails</th>
+    <td class="tg-031e">UC 04.07.01 - ListExpenseDetails</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
@@ -464,7 +464,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.07.01 - SpecificExpenseDetails</th>
+    <td class="tg-031e">UC 04.08.01 - SpecificExpenseDetails</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
@@ -528,7 +528,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.08.01 - EditExpense</th>
+    <td class="tg-031e">UC 04.09.01 - EditExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
@@ -595,7 +595,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.09.01 - DeleteExpense</th>
+    <td class="tg-031e">UC 04.10.01 - DeleteExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
@@ -658,7 +658,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.10.01 - MinNavigateAddExpense</th>
+    <td class="tg-031e">UC 04.11.01 - MinNavigateAddExpense</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">JUnit Test:</th>
