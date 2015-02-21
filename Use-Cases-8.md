@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.01</th>
+    <td class="tg-031e">testGetSubmittedClaims() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -98,7 +98,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.02</th>
+    <td class="tg-031e">testShowClaimDetailsInList() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -148,7 +148,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.03</th>
+    <td class="tg-031e">testClaimListOrder() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -199,7 +199,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.04</th>
+    <td class="tg-031e">testShowClaim() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -249,7 +249,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.05</th>
+    <td class="tg-031e">testGetExpenses() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -299,7 +299,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.06</th>
+    <td class="tg-031e">testShowExpenseDetailsInList() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -349,7 +349,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.07</th>
+    <td class="tg-031e">testShowReceipt() in ClaimsApprovalTest.java</th>
   </tr>    
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -399,7 +399,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.08, TC 08.10</th>
+    <td class="tg-031e">testAddApproverComment(), testCommentMyClaim() in ClaimsApprovalTest.java</th>
   </tr>    
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -462,7 +462,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.09, TC 08.10</th>
+    <td class="tg-031e">testEditApproverComment(), testCommentMyClaim() in ClaimsApprovalTest.java</th>
   </tr>    
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -525,7 +525,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.11, TC 08.12</th>
+    <td class="tg-031e">testApproveOrReturnClaim(), testApproveOrReturnMyClaim() in ClaimsApprovalTest.java</th>
   </tr>   
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -583,7 +583,7 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 08.11, TC 08.12</th>
+    <td class="tg-031e">testApproveOrReturnClaim(), testApproveOrReturnMyClaim() in ClaimsApprovalTest.java</th>
   </tr>  
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
