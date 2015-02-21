@@ -13,8 +13,8 @@ Jared Hostyn:
 * Tests for Use Cases
 
 Tyler Lazar:
-* Use Cases 8
-* Tests for Use Cases
+* ~~Use Cases 8~~
+* ~~Tests for Use Cases~~
 
 Miguel Ramirez:
 * Use Cases 2, 7
