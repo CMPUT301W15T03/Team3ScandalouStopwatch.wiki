@@ -1,7 +1,7 @@
 * Expense Claims / Statuses
-|User Story|US07.01.01|
-|Case Name|SubmitClaimForApproval|
-|JUnit Test| testClaimStatus(),testSubmitClaim() in ClaimStatusTest.java| 
+|Case Name|UC 07.01.01|
+|User Story|US 07.01|
+|Test Cases|testClaimStatus(), testSubmitClaim() in ClaimStatusTest.java| 
 |Participating Actors|Claimant|
 |Goal|Claimant submits a claim for approval|
 |Trigger|Claimant views a claim |
@@ -14,9 +14,9 @@
 
 
 
-|User Story|US07.02.01|
-|Case Name|IncompleteSubmitWarning|
-|JUnit Test|testWarningPopup() in ClaimStatusTest.java|
+|Case Name|UC 07.02.01|
+|User Story|US 07.02|
+|Test Cases|testWarningPopup() in ClaimStatusTest.java|
 |Participating Actors|Claimant|
 |Goal|Claimant sees pop up warning|
 |Trigger|Claimant submits claim|
@@ -29,9 +29,9 @@
 
 
 
-|User Story|US07.03.01|
-|Case Name|NotApprovedClaim|
-|JUnit Test| testClaimNotApproved() in ClaimStatusTest.java|
+|Case Name|UC 07.03.01|
+|User Story|US 07.03|
+|Test Cases|testClaimNotApproved() in ClaimStatusTest.java|
 |Participating Actors|Claimant, Approver|
 |Goal|Claimant sees claim status change|
 |Trigger|Claimer submits claim succesfully|
@@ -45,9 +45,9 @@
 
 
 
-|User Story|US07.04.01|
-|Case Name|ApprovedClaim|
-|JUnit Test| testClaimApproved() in ClaimStatusTest.java|
+|Case Name|UC 07.04.01|
+|User Story|US 07.04|
+|Test Cases|testClaimApproved() in ClaimStatusTest.java|
 |Participating Actors|Claimant|
 |Goal|Claimant sees claim staus change|
 |Trigger|Claimer submits claim succesfully|
@@ -61,9 +61,9 @@
 
 
 
-|User Story|US07.05.01|
-|Case Name|ApproverInformation|
-|JUnit Test| testApproverInfo() in ClaimStatusTest.java|
+|Case Name|UC 07.05.01|
+|User Story|US 07.05|
+|Test Cases|testApproverInfo() in ClaimStatusTest.java|
 |Participating Actors|Claimant|
 |Goal|Claimant sees approver information|
 |Trigger|Claimer submits claim succesfully|
