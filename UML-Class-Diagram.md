@@ -1,1 +1,1 @@
-![UML Class Diagram Image](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/master/Documentation/UMLDiagram.png)
+![UML Class Diagram Image](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/1e2b83754b7fa7b58c9a9d599cdb988724308121/Documentation/UMLDiagram.png)
