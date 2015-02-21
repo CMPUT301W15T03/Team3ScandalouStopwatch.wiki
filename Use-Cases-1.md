@@ -25,8 +25,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.01.01 - NewClaim</th>
+    <td class="tg-031e">UC 01.01.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testNewClaim() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -70,8 +78,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.02.01 - AddDestinaion</th>
+    <td class="tg-031e">UC 01.02.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.02</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testAddDestination() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -120,8 +136,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.03.01 - ClaimDisplayed</th>
+    <td class="tg-031e">UC 01.03.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.03</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testClaimDisplayed() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -165,8 +189,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.04.01 - Edit Claim</th>
+    <td class="tg-031e">UC 01.04.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.04</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testCantEditClaim(), testCanEditClaim() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -214,8 +246,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.05.01 - Delete Claim</th>
+    <td class="tg-031e">UC 01.05.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.05</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testCantDeleteClaim(), testCanDeleteClaim() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -260,8 +300,16 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 01.06.01 - SavedData</th>
+    <td class="tg-031e">UC 01.06.01</th>  
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.06</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testSavedData() in ClaimTest.java</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
