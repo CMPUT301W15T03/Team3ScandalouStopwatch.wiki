@@ -1,7 +1,7 @@
 * Expense Claims / Listing
-|User Story|US02.01.01|
-|Case Name|ListAllClaims|
-|JUnit Test|testEmptyClaimList(),testGetClaims(),testNotifyListeners() in ClaimListTest.java|
+|Case Name|UC 02.01.01 ListAllClaims|
+|User Story|US 02.01|
+|JUnit Test|testEmptyClaimList(), testGetClaims(), testNotifyListeners() in ClaimListTest.java|
 |Participating Actors|Claimant|
 |Goal|claimant sees a list of all claims|
 |Trigger|Claimant goes to the main screen of the app|
@@ -13,8 +13,8 @@
 |Exceptions|3.1. No claims listed|
 
 
-|User Story|US02.02.01|
-|Case Name|SortAllClaims|
+|Case Name|UC 02.02.01 SortAllClaims|
+|User Story|US 02.02|
 |JUnit Test|testSortClaim() in ClaimListTest.java|
 |Participating Actors|Claimant|
 |Goal|claimant sees a list of all claims sorted from most recent to oldest|
