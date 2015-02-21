@@ -15,7 +15,15 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 09.01.01 - DataPushed</th>
+    <td class="tg-031e">UC 09.01.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 09.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testDataPush() in ClaimConnectivityTest.java</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
