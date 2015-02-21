@@ -1,7 +1,7 @@
 * Expense Claims / Tags
-|User Story|US03.01.01|
-|Test Case|3.1|
-|Case Name|TagClaim|
+|Case Name|UC 03.01.01|
+|User Story|US 03.01|
+|Test Cases|testTagClaim() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|Add a tag to an existing claim|
 |Trigger|Claimant wishes to add a tag to a claim|
@@ -14,9 +14,9 @@
 ||5. System adds tag to claim|
 
 
-|User Story|US03.02.01|
-|Test Case|3.2a|
-|Case Name|ViewTags|
+|Case Name|UC 03.02.01|
+|User Story|US 03.02|
+|Test Cases|testViewTags() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|View list of entered tags|
 |Trigger|Claimant goes to tag management screen|
@@ -25,9 +25,9 @@
 |Flow|1. System displays list of entered tags|
 
 
-|User Story|US03.02.01|
-|Test Case|3.2b|
-|Case Name|AddTag|
+|Case Name|UC 03.02.02|
+|User Story|US 03.02|
+|Test Cases|testAddTag() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|Add a new tag to the tag list|
 |Trigger|Claimant indicates that (s)he would like to make a new tag|
@@ -41,9 +41,9 @@
 ||3.2. Return to step 1|
 
 
-|User Story|US03.02.01|
-|Test Case|3.2c|
-|Case Name|RenameTag|
+|Case Name|UC 03.02.03|
+|User Story|US 03.02|
+|Test Cases|testRenameTag() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|Rename a tag in the tag list|
 |Trigger|Claimant indicates that (s)he would like to rename a tag in the tag list|
@@ -57,9 +57,9 @@
 ||3.2. Return to step 1|
 
 
-|User Story|US03.02.01|
-|Test Case|3.2d|
-|Case Name|DeleteTag|
+|Case Name|UC 03.02.04|
+|User Story|US 03.02|
+|Test Cases|testDeleteTag() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|Delete a tag in the tag list|
 |Trigger|Claimant indicates that (s)he would like to delete a tag in the tag list|
@@ -70,9 +70,9 @@
 ||3. System deletes tag and updates all claims that had that tag|
 
 
-|User Story|US03.03.01|
-|Test Case|3.3|
-|Case Name|FilterClaims|
+|Case Name|UC 03.03.01|
+|User Story|US 03.03|
+|Test Cases|testFilterClaims() in ClaimTagsTest.java|
 |Participating Actors|Claimant|
 |Goal|Filter claim list for specific tag(s)|
 |Trigger|Claimant indicates that (s)he would like to filter the claim list|
