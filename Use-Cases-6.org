@@ -1,7 +1,7 @@
 * Expense Items / Receipts
-|User Story|US06.01.01, US06.04.01|
-|Test Case|6.1, 6.4|
-|Case Name|AttachPhoto|
+|Case Name|UC 06.01.01|
+|User Story|US 06.01, US 06.04|
+|Test Cases|testAttachPhoto(), testPhotoSizeLimit() in ExpenseReceiptsTest.java|
 |Participating Actors|Claimant|
 |Goal|Add a photo(that complies with max size) to an expense item|
 |Trigger|Claimant indicates that (s)he would like to add a photo to an expense item|
@@ -18,9 +18,9 @@
 ||3.1. System displays error message, discards photo, and returns to expense item view|
 
 
-|User Story|US06.02.01|
-|Test Case|6.2|
-|Case Name|ViewPhoto|
+|Case Name|UC 06.02.01|
+|User Story|US 06.02|
+|Test Cases|testViewPhoto() in ExpenseReceiptsTest.java|
 |Participating Actors|Claimant|
 |Goal|View the photo attached to an expense item|
 |Trigger|Claimant indicates that (s)he would like to view the photo attached to an expense item|
@@ -29,9 +29,9 @@
 |Flow|1. System displays photo|
 
 
-|User Story|US06.03.01|
-|Test Case|6.3|
-|Case Name|DeletePhoto|
+|Case Name|UC 06.03.01|
+|User Story|US 06.03|
+|Test Cases|testDeletePhoto() in ExpenseReceiptsTest.java|
 |Participating Actors|Claimant|
 |Goal|Delete a photo attached to an expense item|
 |Trigger|Claimant indicates that (s)he would like to delete a photo attached to an expense item|
