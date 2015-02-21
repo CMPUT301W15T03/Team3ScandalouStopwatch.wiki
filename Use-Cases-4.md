@@ -1,15 +1,15 @@
 # Contents
 * [UC 04.01.01 - AddExpense][04.01.01]
 * [UC 04.02.01 - AddExpenseCategory][04.02.01]
-* [UC 04.03.01 - EditExpenseCategory][04.02.02]
-* [UC 04.04.01 - AddExpenseCurrency][04.03.01]
-* [UC 04.05.01 - EditExpenseCurrency][04.03.02]
-* [UC 04.06.01 - FlagExpense][04.04.01]
-* [UC 04.07.01 - ListExpenseDetails][04.05.01]
-* [UC 04.08.01 - SpecificExpenseDetails][04.05.02]
-* [UC 04.09.01 - EditExpense][04.06.01]
-* [UC 04.10.01 - DeleteExpense][04.07.01]
-* [UC 04.11.01 - MinNavigationAddExpense][04.08.01]
+* [UC 04.02.02 - EditExpenseCategory][04.02.02]
+* [UC 04.03.01 - AddExpenseCurrency][04.03.01]
+* [UC 04.03.02 - EditExpenseCurrency][04.03.02]
+* [UC 04.04.01 - FlagExpense][04.04.01]
+* [UC 04.05.01 - ListExpenseDetails][04.05.01]
+* [UC 04.05.02 - SpecificExpenseDetails][04.05.02]
+* [UC 04.06.01 - EditExpense][04.06.01]
+* [UC 04.07.01 - DeleteExpense][04.07.01]
+* [UC 04.08.01 - MinNavigationAddExpense][04.08.01]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
@@ -37,17 +37,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.01.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
     <td class="tg-031e">UC 04.01.01 - AddExpense</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testCreateExpense() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.01</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testCreateExpense()</th>
+  </tr>  
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -100,17 +100,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.02.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.02.01 - AddExpenseCategory</th>
+    <td class="tg-031e">UC 04.02.01</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseCategories() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.02</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseCategories</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -164,15 +164,15 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.02.01</th>
+    <td class="tg-031e">US 04.02</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.03.01 - EditExpenseCategory</th>
+    <td class="tg-031e">UC 04.02.02</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseCategories() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseCategories</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
@@ -226,17 +226,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.03.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.04.01 - AddExpenseCurrency</th>
+    <td class="tg-031e">UC 04.03.01 - AddExpenseCurrency</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseCurrency() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.03</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseCurrency()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -289,17 +289,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.03.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.05.01 - EditExpenseCurrency</th>
+    <td class="tg-031e">UC 04.03.02 - EditExpenseCurrency</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseCurrency() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.03</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseCurrency()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -352,17 +352,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.05.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.06.01 - FlagExpense</th>
+    <td class="tg-031e">UC 04.04.01 - FlagExpense</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseFlag() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.05</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseFlag()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -406,17 +406,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.05.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.07.01 - ListExpenseDetails</th>
+    <td class="tg-031e">UC 04.05.01 - ListExpenseDetails</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseDetails() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.05</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseDetails()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -459,17 +459,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">UC 04.05.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.08.01 - SpecificExpenseDetails</th>
+    <td class="tg-031e">UC 04.05.02 - SpecificExpenseDetails</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseDetails() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.05</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseDetails()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -523,17 +523,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.06.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.09.01 - EditExpense</th>
+    <td class="tg-031e">UC 04.06.01 - EditExpense</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseEdit() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.02</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseEdit()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -590,17 +590,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.07.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.10.01 - DeleteExpense</th>
+    <td class="tg-031e">UC 04.07.01 - DeleteExpense</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseDelete() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.07</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseDelete()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
@@ -653,17 +653,17 @@
 </style>
 <table class="tg">
   <tr>
-    <th align="Left" class="tg-031e">User Story:</th>
-    <td class="tg-031e">US 04.08.01</th>
-  </tr>
-  <tr>
     <th align="Left" class="tg-031e">Case Name:</th>
-    <td class="tg-031e">UC 04.11.01 - MinNavigateAddExpense</th>
+    <td class="tg-031e">UC 04.08.01 - MinNavigateAddExpense</th>
   </tr>
   <tr>
-    <th align="Left" class="tg-031e">JUnit Test:</th>
-    <td class="tg-031e">testExpenseNavigation() in ExpenseOverallTests.java</th>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.08</th>
   </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC testExpenseNavigation()</th>
+  </tr> 
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
