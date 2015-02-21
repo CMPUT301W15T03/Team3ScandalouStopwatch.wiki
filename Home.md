@@ -9,7 +9,7 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 US01.05.01
 As a claimant, I want to delete an expense claim while changes are allowed.
 
-###4-6 (including activity - edit expense):
+###4-6 (including activity - edit claim):
 
 US01.01.01
 As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.
@@ -31,7 +31,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 US05.01.01
 As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
 
-###10-12 (including activity - view expense):
+###10-12 (including activity - add expense):
 
 US04.05.01
 As a claimant, I want to view an expense item and its details.
@@ -53,7 +53,7 @@ As a claimant, I want the category for an expense item to be one of air fare, gr
 US04.03.01
 As a claimant, I want the currency for an expense amount to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.
 
-###16-18 (including activity - add expense):
+###16-18 (including activity - edit expense):
 US04.04.01
 As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
 
