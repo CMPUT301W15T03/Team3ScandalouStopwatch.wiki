@@ -1,1 +1,1 @@
-![Group Schedule / Project Targets](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/5f537cbd8efbe7c4f1c60133501bcbe38fd3a6ef/Documentation/groupGantt.jpg)
+![Group Schedule / Project Targets](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/master/Documentation/groupgant.png)
