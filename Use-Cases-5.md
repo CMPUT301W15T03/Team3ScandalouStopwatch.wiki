@@ -15,7 +15,7 @@
 <table class="tg">
   <tr>
     <th align="Left" class="tg-031e">Name:</th>
-    <td class="tg-031e">UC 05.01.01 - ExpenseDisplayed</th>
+    <td class="tg-031e">UC 05.01.01</th>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">User Story:</th>
@@ -23,8 +23,8 @@
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Test Cases:</th>
-    <td class="tg-031e">TC 05.01</th>
-  </tr> 
+    <td class="tg-031e">testExpenseDisplayed() in ExpenseListTest.java</th>
+  </tr>
   <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
