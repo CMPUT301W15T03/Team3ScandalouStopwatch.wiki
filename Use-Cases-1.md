@@ -16,16 +16,6 @@
 
 <!-- Use Case 01.01.01 -->
 <a name="01.01.01"></a> 
-### UC 01.01.01 Test Cases:
-    public void testNewClaim() {
-        String name = "test";
-        Date sDate = new Date(123)
-        Date eDate = new Date(456)
-        Claim newClaim = new Claim(name, sDate, eDate);
-        assertTrue("Names should match", newClaim.getName().equals(name));
-        assertTrue("Start date should match", newClaim.getStartDate().equals(sDate));
-        assertTrue("End date should match", newClaim.getEndDate().equals(eDate));
-    }
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -72,20 +62,6 @@
 
 <!-- Use Case 01.02.01 -->
 <a name="01.02.01"></a> 
-### UC 01.02.01 Test Cases:
-    public void testAddDestinaion() {
-        Claim newClaim = new Claim();
-        String l1 = "Place";
-        String r1 = "Reason";
-        String l2 = "Place 2";
-        Stirng r2 = "Reason 2";
-        Destination newDestination = new (l1, r1);
-        Destination secDestination = new (l2, r2);
-        assertFalse("The two destinations should be different", 
-                    newDestination.equals(secDestination));
-        assertTrue("Place should match", newDestination.getLocation.equals(l1));
-        assertTrue("Reason should match", newDesination.getReason.equals(r2));
-    }
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
@@ -135,17 +111,6 @@
 
 <!-- Use Case 01.03.01 -->
 <a name="01.03.01"></a> 
-### UC 01.03.01 Test Cases:
-    public void testClaimDisplayed() {
-        ViewClaimActivity activity = startWithClaim();
-        View allViews = activity.getWindow().getDecorView();
-        TextView claimName = (TextView) activity.findViewById(R.id.claimNameText);
-        TextView startDate = (TextView) activity.findViewById(R.id.startDateText);
-        TextView endDate = (TextView) activity.findViewById(R.id.endDateText);
-        ViewAsserts.assertOnScreen(allViews, (View) claimName);
-        ViewAsserts.assertOnScreen(allViews, (View) startDate);
-        ViewAsserts.assertOnScreen(allViews, (View) endDate);
-    }
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -191,40 +156,6 @@
 
 <!-- Use Case 01.04.01 -->
 <a name="01.04.01"></a> 
-### UC 01.04.01 Test Cases:
-    public void testCantEditClaim() {
-        String name = "test";
-        Date sDate = new Date(123);
-        Date eDate = new Date(456);
-        String diffName = "tester";
-        Date diffSDate = new Date(789);
-        Claim newClaim = new Claim(name, sDate, eDate);
-        newClaim.setCanEdit(false);
-        newClaim.setName(diffName);
-        newClaim.setStartDate(diffSDate);
-        assertTrue("Name should not have changed", newClaim.getName.equals(name));
-        assertTrue("Start date should not have changed", 
-                    newClaim.getStartDate.equals(sDate);
-        assertTrue("End date should not have changed", 
-                    newClaim.getEndDate.equals(eDate));
-    }
-
-    public void testCanEditClaim() {
-        String name = "test";
-        Date sDate = new Date(123);
-        Date eDate = new Date(456);
-        String diffName = "tester";
-        Date diffSDate = new Date(789);
-        Claim newClaim = new Claim(name, sDate, eDate);
-        newClaim.setCanEdit(true);
-        newClaim.setName(diffName);
-        newClaim.setStartDate(diffSDate);
-        assertTrue("Name should have changed", newClaim.getName.equals(diffName));
-        assertTrue("Start date should have changed", 
-                    newClaim.getStartDate.equals(diffSDate);
-        assertTrue("End date should not have changed", 
-                    newClaim.getEndDate.equals(eDate));
-    }
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -273,31 +204,8 @@
 </table>
 
 <!-- Use Case 01.05.01 -->
-<a name="01.05.01"></a> testCantEditClaim
-### UC 01.05.01 Test Cases:
-    public void testCantDeleteClaim() {
-        String name = "test";
-        Date sDate = new Date(123);
-        Date eDate = new Date(456);
-        Claim newClaim = new Claim(name, sDate, eDate);
-        ClaimList claimsList = new ClaimList();
-        claimsList.add(newClaim);
-        newClaim.setCanEdit(false);
-        claimsList.remove(newClaim);
-        assertEquals("Count should still be one", claimsList.getCount(), 1);
-    }
+<a name="01.05.01"></a>
 
-    public void testCanDeleteClaim() {
-        String name = "test";
-        Date sDate = new Date(123);
-        Date eDate = new Date(456);
-        Claim newClaim = new Claim(name, sDate, eDate);
-        ClaimList claimsList = new ClaimList();
-        claimsList.add(newClaim);
-        newClaim.setCanEdit(true);
-        claimsList.remove(newClaim);
-        assertEquals("Count should be zero", claimsList.getCount(), 0);
-    }
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
@@ -343,21 +251,6 @@
 
 <!-- Use Case 01.06.01 -->
 <a name="01.06.01"></a> 
-### UC 01.06.01 Test Cases:
-	public void testSavedData() {
-		String name = "Justin";
-		Date sDate = new Date(123);
-		Date eDate = new Date(456);
-		ClaimList claims = new ClaimList();
-		Claim claim = new Claim(name, sDate, eDate); 
-		claims.add(claim);
-		claims.saveList();
-
-		ClaimList claims2 = new ClaimList();
-		claims2.loadList();
-
-		assertEquals("Two claim lists are not equal", claims, claims2);
-	}
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
