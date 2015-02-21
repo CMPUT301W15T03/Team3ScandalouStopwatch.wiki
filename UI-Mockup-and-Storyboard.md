@@ -2,7 +2,7 @@ Link to area in repository containing the UI Mockup: [Download UI Mockup (ppsx)]
 
 Link to area in repository containing the Storyboard: [Download Storyboard (ppsx)](https://github.com/CMPUT301W15T03/Team3ScandalouStopwatch/blob/master/Documentation/CT%20Storyboard.ppsx?raw=true)
 
-NOTES:
+###NOTES:
 
 " -- In the UI mockup, the part for the approver screen where the approver can edit a claim would had been better shown with a separate screen. "
 - The UI mockup currently does not display the approver's edit claim screen yet.
