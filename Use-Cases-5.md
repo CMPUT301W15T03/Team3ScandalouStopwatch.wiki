@@ -18,6 +18,14 @@
     <td class="tg-031e">UC 05.01.01 - ExpenseDisplayed</th>
   </tr>
   <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 05.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">TC 05.01</th>
+  </tr> 
+  <tr>
     <th align="Left" class="tg-031e">Participating Actors:</td>
     <td class="tg-031e">Claimant</td>
   </tr>
