@@ -1,4 +1,4 @@
-![Group Schedule / Project Targets](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/master/Documentation/groupgant.png)
+![Group Schedule / Project Targets](https://raw.githubusercontent.com/CMPUT301W15T03/Team3ScandalouStopwatch/master/Documentation/otherDocs/GANTTChart.png)
 ###Color Scheme:
 #####-Clarke Chomyc = Blue
 #####-Josie Drozdowski = Pink
