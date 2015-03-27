@@ -1,16 +1,16 @@
 * Geolocation
 |Case Name|UC 10.01.01|
 |User Story|US 10.01|
-|Test Cases|testHomeLocationSet() in UserGeolocationTest.java | 
+|Test Cases|testHomeLocationSet() in UserGeolocationTest.java| 
 |Participating Actors|Claimant|
 |Goal|Be able to set a home geolocation|
-|Trigger|Long click on user in the choose user screen |
+|Trigger|Long click on user in the choose user screen|
 |Precondition|Claimant opens app and long clicks on user|
 |Postcondition|On success,the claimant sees home geolocation when he logs in as a user|
-|Flow|1. Claimant opens app |
+|Flow|1. Claimant opens app|
 ||2. Claimant long clicks user name|
-||3.Claimant chooses between Gps or map to set location |
-||4. Claimant sees the location when he signs in as user |  
+||3.Claimant chooses between Gps or map to set location|
+||4. Claimant sees the location when he signs in as user|  
 
 
 |Case Name|UC 10.02.01|
@@ -21,13 +21,13 @@
 |Trigger|Long click on user in the choose user screen|
 |Precondition|Claimant opens app and long clicks on user|
 |Postcondition|On success, the claimant sees home geolocation when he logs in as a user|
-|Flow|1. Claimant opens app |
+|Flow|1. Claimant opens app|
 ||2. Claimant long clicks user name|
-||3.Claimant chooses between Gps or map to set location |
+||3.Claimant chooses between Gps or map to set location|
 ||4.If claimant choose GPS, phone gps will set location|
-||5. If claimant choose map, Google maps with appear |
+||5. If claimant choose map, Google maps with appear|
 ||6. Claimant choose location|
-||7.Claimant sees the location when he signs in as user |  
+||7.Claimant sees the location when he signs in as user|  
 
 |Case Name|UC 10.03.01|
 |User Story|US 10.03|
@@ -53,7 +53,7 @@
 |Postcondition|On success,claimant sees home geolocation when he logs in as a user|
 |Flow|1.  Claimant opens app|
 ||2.  Claimant long clicks user name|
-||3. Claimant choose map, Google maps with appear |
+||3. Claimant choose map, Google maps with appear|
 ||4. Claimant sees list of geolocations|
 ||5.Claimant chooses location|
 
