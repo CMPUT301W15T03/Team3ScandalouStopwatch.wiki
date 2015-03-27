@@ -10,8 +10,7 @@
 |Flow|1. Claimant opens app |
 ||2. Claimant long clicks user name|
 ||3.Claimant chooses between Gps or map to set location |
-||4. Claimant sees the location when he signs in as user |
-
+||4. Claimant sees the location when he signs in as user |  
 
 
 |Case Name|UC 10.02.01|
@@ -28,8 +27,7 @@
 ||4.If claimant choose GPS, phone gps will set location|
 ||5. If claimant choose map, Google maps with appear |
 ||6. Claimant choose location|
-||7.Claimant sees the location when he signs in as user |
-
+||7.Claimant sees the location when he signs in as user |  
 
 |Case Name|UC 10.03.01|
 |User Story|US 10.03|
@@ -42,9 +40,7 @@
 |Flow|1. Claimant starts new claim|
 ||2. Claimant clicks add Destination button|
 ||3. List of destinations appear and a map with the places|
-||4.Claimant chooses destination based on the map|
-
-
+||4.Claimant chooses destination based on the map|  
 
 
 |Case Name|UC 10.03.02|
