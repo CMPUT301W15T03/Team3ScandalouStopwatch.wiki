@@ -1,0 +1,43 @@
+###ClaimListActivity.java:
+
+    Was setting the screen for approver/user mode in both onCreate and onResume, so these lines
+    of code were extracted into its own method - setScreenMode();
+    
+    Also extracted code from onCreate into two more methods: setApplicationUser() for setting
+    the user when coming into this activity and setButtons() for setting all the onClicks for
+    view elements.
+    
+    Suggested that tagsList and tagsBooleanArray should be extracted but tagsBooleanArray is
+    used in just this activity so the refactoring was not performed. 
+    
+###ExpenseListActivity.java:
+
+    Long Method smell for when the activity updated the totals textview at the bottom of the 
+    screen. This method was not broken up, but instead extracted into the Claim class as it makes
+    sense that the Claim itself calculates its own total string rather than the activity.
+    
+###UserSelectActivity.java:
+
+    UserSelectActivity had a God Class smell since it create and set all the information in the
+    UserInformationDialog. Extracted this into a DialogCreator class that the activity now talks
+    to to get the UserInformationDialog.
+    
+###EditClaimActivity.java:
+
+    Activiy had a God class smell since it was checking all of the current claim's conditions.
+    Refactored these methods (canClaimBeSent and checkIncompleteExpenses) into the Claim class.
+    
+    Pulled out the display elements being set from onCreate into their own methods so onCreate
+    is easier to read what's going on. 
+    
+    Pulled out getTagsString and getTagsList from the activity and put it into the Claim class
+    since it makes more sense to let the claim deal with converting its tagsList to a String and
+    back into an ArrayList.
+    
+###EditExpenseActivity.java:
+
+    The activity was taking care of creating the path for taking a reciept and details for taking
+    the picture (God Class) so a separate Photo class was created for the activity to call and
+    get the picture back. 
+    
+    
