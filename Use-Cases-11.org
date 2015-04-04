@@ -1,0 +1,26 @@
+* Expense Claims/Long Trip Summary - Use Cases
+|Case Name|UC 11.01.01|
+|User Story|US 10.01|
+|Test Cases|testMonthSummary() in UserLongTripClaimTest.java| 
+|Participating Actors|Claimant|
+|Goal|Be able to set a see a Monthly summary of claims done by one claimant and its totals|
+|Trigger|Long click on claim in the list claim screen, choose summary|
+|Precondition|Claimant selects Summary by Month|
+|Postcondition|On success,the claimant sees summary|
+|Flow|1. Claimant long clicks user name|
+||2. Claimant selects Summary by Month |
+||3.Claimant sees summary of claims for the current month, can scroll through months|
+ 
+
+
+|Case Name|UC 11.02.01|
+|User Story|US 10.02|
+|Test Cases|testYearlySummary() in UserLongTripClaimTest.Java|
+|Participating Actors|Claimant|
+|Goal|Be able to set a see a Yearly summary of claims done by one claimant and its totals|
+|Trigger|Long click on claim in the list claim screen, choose summary|
+|Precondition|Claimant selects Summary by Year|
+|Postcondition|On success,the claimant sees summary|
+|Flow|1. Claimant long clicks user name|
+||2. Claimant selects Summary by Year |
+||3.Claimant sees summary of claims for the current Year, can scroll through months|
