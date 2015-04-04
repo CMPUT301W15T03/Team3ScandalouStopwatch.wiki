@@ -1,4 +1,4 @@
-* Expense Claims / Statuses
+* Expense Claims / Statuses  - Use Cases
 |Case Name|UC 07.01.01|
 |User Story|US 07.01|
 |Test Cases|testClaimStatus(), testSubmitClaim() in ClaimStatusTest.java| 
