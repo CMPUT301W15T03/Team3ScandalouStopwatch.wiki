@@ -1,4 +1,4 @@
-* Geolocation Use Cases
+* Geolocation-Use Cases
 |Case Name|UC 10.01.01|
 |User Story|US 10.01|
 |Test Cases|testHomeLocationSet() in UserGeolocationTest.java| 
