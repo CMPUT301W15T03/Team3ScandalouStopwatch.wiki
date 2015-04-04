@@ -6,4 +6,4 @@
 #####-Tyler Lazar = Yellow
 #####-Miguel Ramirez = Dark Blue
 #####-Justin Wu = Green
-#####-Pending Distribution = Gray
+#####-Pending Use Cases denoted with a Pending as the status
