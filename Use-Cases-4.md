@@ -10,6 +10,7 @@
 * [UC 04.06.01 - EditExpense][04.06.01]
 * [UC 04.07.01 - DeleteExpense][04.07.01]
 * [UC 04.08.01 - MinNavigationAddExpense][04.08.01]
+* [UC 04.09.01 - GeolocationAddExpense][04.08.01]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
@@ -671,6 +672,75 @@
   <tr>
     <th align="Left" class="tg-031e">Goal:</td>
     <td class="tg-031e">Have minimal required navigation in the user interface for adding an expense.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant selects a claim and then adds an expense to it.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant knows which claim they want to add the new expense to and that expenses details.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The expense list for the specified claim is updated with the new expense.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>System displays all current claims.</li>
+            <li>Claimant selects the claim they want to add an expense to.</li>
+            <li>Claimant initiates adding a new expense to claim.</li>
+            <li>System prompts Claimant to enter expense information.</li>
+            <li>Claimant fills in the fields.</li>
+            <li>Claimant confirms expense addition.</li>
+            <li>System displays expenses of the claim.</li>
+        </ol>
+    </td>
+  </tr>
+<tr>
+    <th align="Left" class="tg-031e">Exceptions:</td>
+    <td class="tg-031e">
+       <dl>
+            <dd>3.1. Claim is not allowed to be modified.</dd>
+            <dd>3.2. System prompts Claimant that claim cannot be modified.</dd>
+            <dd>3.3. Return to step 1.</dd>
+            <dd>6.1. Required fields are not filled or in wrong format.</dd>
+            <dd>6.2. System prompts Claimant which fields need filling or editing.</dd>
+            <dd>6.3. Return to step 1.</dd>
+       </dl>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 04.09.01 -->
+<a name="04.09.01"></a> 
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Case Name:</th>
+    <td class="tg-031e">UC 04.08.01</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 04.09</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testExpenseGeolocation() in ExpenseOverallTests.java</th>
+  </tr> 
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.</td>
   </tr>
   <tr>
     <th align="Left" class="tg-031e">Trigger:</td>
