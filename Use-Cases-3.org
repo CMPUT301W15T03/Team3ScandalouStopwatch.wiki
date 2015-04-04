@@ -1,4 +1,4 @@
-* Expense Claims / Tags
+* Expense Claims / Tags - Use Cases
 |Case Name|UC 03.01.01|
 |User Story|US 03.01|
 |Test Cases|testTagClaim() in ClaimTagsTest.java|
