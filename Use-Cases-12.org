@@ -1,0 +1,29 @@
+*Approver Password/Hierarchy - Use Cases
+|Case Name|UC 12.01.01|
+|User Story|US 10.01|
+|Test Cases|testPassword() in ApproverHierarchyTest.java| 
+|Participating Actors|Approver|
+|Goal|Be able to set a password|
+|Trigger|Long click on user in the choose user screen|
+|Precondition|Claimant changes role to approver|
+|Postcondition|On success,approver sees insert password pop up|
+|Flow|1. Claimant opens app|
+||2. Claimant signs in|
+||3.Claimant changes role to approver|
+||4. Approver sees password pop up|  
+
+
+|Case Name|UC 12.02.01|
+|User Story|US 10.02|
+|Test Cases|testHierarchy() in ApproverHierarchyTest.Java|
+|Participating Actors|Approver|
+|Goal|Be able to see the Hierarchy of approvers|
+|Trigger|Long click on user in the choose user screen|
+|Precondition|Claimant changes role to approver|
+|Postcondition|On success, the claimant sees a list of approvers categorized by level and chooses the level and inputs password|
+|Flow|1. Claimant opens app|
+||2. Claimant signs in|
+||3.Claimant changes role to approver|
+||4. Approver sees pop up with level of approver|  
+||5. Approver chooses level |
+||6. Approver inputs password|
