@@ -1,4 +1,4 @@
-* Expense Claims / Listing
+* Expense Claims / Listing Use Cases
 |Case Name|UC 02.01.01 ListAllClaims|
 |User Story|US 02.01|
 |Test Cases|testEmptyClaimList(), testGetClaims(), testNotifyListeners() in ClaimListTest.java|
