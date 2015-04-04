@@ -57,6 +57,8 @@
 ||4. Claimant sees list of geolocations|
 ||5.Claimant chooses location|
 
+
+
 |Case Name|UC 10.04.01|
 |User Story|US 10.04|
 |Test Cases|testAddressGeolocations in UserGeolocationTest.Java|
