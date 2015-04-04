@@ -29,6 +29,8 @@
 ||6. Claimant choose location|
 ||7.Claimant sees the location when he signs in as user|  
 
+
+
 |Case Name|UC 10.03.01|
 |User Story|US 10.03|
 |Test Cases|testListSetDestination in UserGeolocationTest.Java|
