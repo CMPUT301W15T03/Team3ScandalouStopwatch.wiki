@@ -5,6 +5,7 @@
 * [UC 01.04.01][01.04.01]
 * [UC 01.05.01][01.05.01]
 * [UC 01.06.01][01.06.01]
+* [UC 01.07.01][01.07.01]
 
 [01.01.01]: #01.01.01
 [01.02.01]: #01.02.01
@@ -12,6 +13,7 @@
 [01.04.01]: #01.04.01
 [01.05.01]: #01.05.01
 [01.06.01]: #01.06.01
+[01.07.01]: #01.07.01
 <hr>
 
 <!-- Use Case 01.01.01 -->
@@ -337,6 +339,62 @@
             <li>Claimant creates/edits/deletes a claim</li>
             <li>System updates information about the claim</li>
             <li>System saves information about the claim</li>
+        </ol>
+    </td>
+  </tr>
+</table>
+
+<!-- Use Case 01.07.01 -->
+<a name="01.07.01"></a> 
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th align="Left" class="tg-031e">Name:</th>
+    <td class="tg-031e">UC 01.07.01</th>  
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">User Story:</th>
+    <td class="tg-031e">US 01.07</th>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Test Cases:</th>
+    <td class="tg-031e">testGeolocation() in ClaimTest.java</th>
+  </tr> 
+  <tr>
+    <th align="Left" class="tg-031e">Participating Actors:</td>
+    <td class="tg-031e">Claimant</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Goal:</td>
+    <td class="tg-031e">Attach a geolocation to a destination.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Trigger:</td>
+    <td class="tg-031e">Claimant creates, edits, or deletes a claim.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Precondition:</td>
+    <td class="tg-031e">Claimant creates a claim or changes informtestCantEditClaimation about a claim.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Postcondition:</td>
+    <td class="tg-031e">The claim will have a geolocation for a particular location.</td>
+  </tr>
+  <tr>
+    <th align="Left" class="tg-031e">Flow:</td>
+    <td class="tg-031e">
+        <ol>
+            <li>Claimant creates/edits/deletes a claim</li>
+            <li>Claimant inputs a location</li>
+            <li>Claimant clicks on location</li> 
+            <li>Claimant chooses to set location on a map or using gps</li>
+            <li>Claimant chooses location</li>
+            <li>System shows new location in the list</li>
         </ol>
     </td>
   </tr>
