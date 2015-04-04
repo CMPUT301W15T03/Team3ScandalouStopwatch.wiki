@@ -1,4 +1,4 @@
-# Contents
+# Expense Items / Overall - Use Cases
 * [UC 04.01.01 - AddExpense][04.01.01]
 * [UC 04.02.01 - AddExpenseCategory][04.02.01]
 * [UC 04.02.02 - EditExpenseCategory][04.02.02]
