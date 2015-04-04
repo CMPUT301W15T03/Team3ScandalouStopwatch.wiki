@@ -8,4 +8,5 @@
 #####-Justin Wu = Green
 #####----------------------------
 #####-Work Done: 45/50 Use cases
-#####-Pending Use Cases denoted with a Pending as the status
+#####-Completed Use Cases denoted with Status: Done 
+#####-Pending Use Cases denoted with Status: Pending
