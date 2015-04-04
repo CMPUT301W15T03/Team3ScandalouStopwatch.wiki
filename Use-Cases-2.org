@@ -27,3 +27,17 @@
 ||4. system present claim list|
 |Exceptions|3.1 no claims|
 ||3.2 no date in the expense items|
+
+|Case Name|UC 02.03.01 DistanceClaims|
+|User Story|US 02.03|
+|Test Cases|testSortClaim() in ClaimListTest.java|
+|Participating Actors|Claimant|
+|Goal| claimant sees list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel.|
+|Trigger|Claimant adds a claim|
+|Precondition|claimant sets destination with geolocation|
+|Postcondition|On success, a color line appears on the bottom of the claims displayed|
+|Flow|1. Claimant starts new claim|
+||2. Claimant inputs all information|
+||3. Claimant adds the claim |
+||4. system present claim list with color coded bottom line|
+|Exceptions|3.1 no claims|
