@@ -57,5 +57,16 @@
 ||4. Claimant sees list of geolocations|
 ||5.Claimant chooses location|
 
-
-
+|Case Name|UC 10.04.01|
+|User Story|US 10.04|
+|Test Cases|testAddressGeolocations in UserGeolocationTest.Java|
+|Participating Actors|Claimant|
+|Goal|Be able to view the city, country and address of the geolocation usign a map when setting home location|
+|Trigger|Long click on user in the choose user screen|
+|Precondition|Claimant opens app and long clicks on user|
+|Postcondition|On success,claimant sees home geolocation address when he logs in as a user|
+|Flow|1.  Claimant opens app|
+||2.  Claimant long clicks user name|
+||3. Claimant choose map, Google maps with appear|
+||4.Claimant chooses location|
+||5.Claimant sees location when he signs in|
