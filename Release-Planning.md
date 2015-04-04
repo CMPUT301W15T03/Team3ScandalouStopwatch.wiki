@@ -6,4 +6,6 @@
 #####-Tyler Lazar = Yellow
 #####-Miguel Ramirez = Dark Blue
 #####-Justin Wu = Green
+#####----------------------------
+#####-Work Done: 45/50 Use cases
 #####-Pending Use Cases denoted with a Pending as the status
