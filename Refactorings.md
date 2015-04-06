@@ -61,3 +61,9 @@
     The feature envy fix suggested moving the calculation between the User's
     home distance and the Claim into the User class. This seem better suited
     as all the Claims are being compared to the User.
+
+###Expense.java:
+
+    Similarily to the Claim class, the God class suggested the Expense class
+    should remove most of it's variables. The suggestions are not taken for
+    the same reason as the Claim class. 
