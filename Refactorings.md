@@ -64,6 +64,6 @@
 
 ###Expense.java:
 
-    Similarily to the Claim class, the God class suggested the Expense class
+    Similarly to the Claim class, the God class suggested the Expense class
     should remove most of it's variables. The suggestions are not taken for
     the same reason as the Claim class. 
