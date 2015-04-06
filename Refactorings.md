@@ -49,3 +49,15 @@
 
     onCreate had a long method smell so the setting up of the listeners was relocated to the
     setUpListeners() method, making onCreate much easier to read and work with.
+
+###Claim.java:
+
+    Most of the God class suggestions for this class suggested to extract out
+    things such as the description, currency, and tags. If any of these 
+    variables held more information then just text, the refactoring suggestions
+    may have been taken. For the purposes of this application, we did not take
+    the suggestions. The long method also related to the currency. 
+    
+    The feature envy fix suggested moving the calculation between the User's
+    home distance and the Claim into the User class. This seem better suited
+    as all the Claims are being compared to the User.
