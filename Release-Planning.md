@@ -7,6 +7,6 @@
 #####-Miguel Ramirez = Dark Blue
 #####-Justin Wu = Green
 #####----------------------------
-#####-Work Done: 45/50 Use cases
+#####-Work Done: 50/50 Use cases
 #####-Completed Use Cases denoted with Status: Done 
 #####-Pending Use Cases denoted with Status: Pending
